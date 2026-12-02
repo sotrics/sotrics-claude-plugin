@@ -1,0 +1,5 @@
+{
+  "mcpServers": {
+    "sotrics": { "type": "http", "url": "https://app.sotrics.com/api/mcp" }
+  }
+}

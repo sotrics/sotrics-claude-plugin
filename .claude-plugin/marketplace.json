@@ -1,0 +1,15 @@
+{
+  "name": "sotrics",
+  "owner": {
+    "name": "Muhammad Wajahat"
+  },
+  "plugins": [
+    {
+      "name": "sotrics",
+      "source": "./",
+      "description": "Sotrics skill library for Amazon, eBay and Etsy sellers: PPC, keywords, listings, research, sourcing, finance, inventory and brand workflows.",
+      "version": "1.0.0"
+    }
+  ],
+  "description": "Sotrics skill library for Amazon, eBay and Etsy sellers."
+}
