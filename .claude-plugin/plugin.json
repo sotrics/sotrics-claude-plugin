@@ -19,5 +19,8 @@
     "seller",
     "mcp"
   ],
-  "privacyPolicyUrl": "https://app.sotrics.com/legal/privacy"
+  "privacyPolicyUrl": "https://app.sotrics.com/legal/privacy",
+  "displayName": "Sotrics",
+  "supportUrl": "https://app.sotrics.com/docs/ai",
+  "termsOfServiceUrl": "https://app.sotrics.com/legal/terms"
 }
