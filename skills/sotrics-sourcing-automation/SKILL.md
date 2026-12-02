@@ -10,7 +10,7 @@ Sotrics tool: Supply chain → Supplier tracker and Sourcing automation (`/suppl
 Question it answers: which suppliers can make this product at a cost that passes the gate, and what is the next message?
 
 ## 0. Pick the mode
-Connected mode (`references/connected-mode.md`) for the tracker and automation. Without it, use `sotrics-supplier-sourcing`
+Connected mode (`../../shared/connected-mode.md`) for the tracker and automation. Without it, use `sotrics-supplier-sourcing`
 on the seller's own quote sheet.
 
 ## 1. Intake (ask first, do not guess)
@@ -50,6 +50,6 @@ Sotrics computes landed cost, margin, ROI and score; use them, never a second fo
 5. Next steps: samples, freight quote, purchase order (reminders only; Sotrics never pays).
 
 ## Dashboard (final output)
-Build the result as a dashboard artifact in the Sotrics app look (`references/dashboard-style.md`). KPI cards: suppliers
+Build the result as a dashboard artifact in the Sotrics app look (`../../shared/dashboard-style.md`). KPI cards: suppliers
 contacted, quoted, passing the gate, best landed cost, best ROI. Sections: quote table, shortlist, gate progress, approvals
 waiting, freight options, data gaps (provisional freight, estimated tariff).

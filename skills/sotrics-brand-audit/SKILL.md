@@ -6,7 +6,7 @@ description: Runs a Sotrics brand audit (product, keyword, PPC and operations au
 # Sotrics Brand Audit
 
 ## 0. Pick the mode
-Sotrics tools available → **Connected mode** (`references/connected-mode.md`): live data, start with `list_accounts`.
+Sotrics tools available → **Connected mode** (`../../shared/connected-mode.md`): live data, start with `list_accounts`.
 Otherwise **Files mode**: follow the file instructions below. Say which one you use. Modes can be mixed (e.g. Sotrics data
 plus a hand-downloaded Ads bulk file while the Ads API is pending); label every figure with its source.
 
@@ -26,7 +26,7 @@ Connected-mode data mapping:
 Use the finished figures from the tools (no second formula). A `demo` or "unavailable" answer is said first and that part
 moves to Files mode. The 2-year forecast in this skill is a trend scenario, not Sotrics' restock forecast.
 
-Files mode: before requesting any file, read `references/download-and-wait-protocol.md` and follow it exactly (request all files, 5-minute check loop, validate before analysing). Ask the intake questions before doing anything else. Never invent data; log gaps.
+Files mode: before requesting any file, read `../../shared/download-and-wait-protocol.md` and follow it exactly (request all files, 5-minute check loop, validate before analysing). Ask the intake questions before doing anything else. Never invent data; log gaps.
 
 
 
@@ -35,7 +35,7 @@ Goal: a whole-brand audit that ends in a forecast and an action plan per team.
 ## 1. First question (mandatory)
 Ask: **"What are your monthly expenses (personal and business) - your dream number?"** The audit is built around the profit the brand must make to cover it. Also ask marketplace, brand name, and ASINs in scope.
 
-## 2. Files (follow references/download-and-wait-protocol.md)
+## 2. Files (follow ../../shared/download-and-wait-protocol.md)
 - Business Report by child ASIN (90 days)
 - Ads Bulk file + SP Search Term Report (60 days)
 - Inventory and LTSF reports
@@ -63,4 +63,4 @@ Ask: **"What are your monthly expenses (personal and business) - your dream numb
 Word report + Excel workbook (product table with FBA Fee % and Amazon Total Fees % columns).
 
 ## Dashboard (final output)
-Build the result as a dashboard artifact in the Sotrics app look (references/dashboard-style.md). Contents: KPI cards: monthly CM3 vs dream number, TACoS, CM2, organic share, days of cover. Sections: Product audit table, Keyword audit, PPC summary, Operations, Brand summary (red/amber/green), 2-year forecast line chart, Action plan by team (Brand management, PPC, Product R&D, Operations) ranked by CM3 $ impact, Data gaps.
+Build the result as a dashboard artifact in the Sotrics app look (../../shared/dashboard-style.md). Contents: KPI cards: monthly CM3 vs dream number, TACoS, CM2, organic share, days of cover. Sections: Product audit table, Keyword audit, PPC summary, Operations, Brand summary (red/amber/green), 2-year forecast line chart, Action plan by team (Brand management, PPC, Product R&D, Operations) ranked by CM3 $ impact, Data gaps.

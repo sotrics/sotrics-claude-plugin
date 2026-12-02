@@ -10,8 +10,8 @@ Question it answers: can shoppers find this ASIN when they search this exact key
 indexed and sit on page 9.
 
 ## 0. Pick the mode
-Sotrics tools available → Connected mode (`references/connected-mode.md`). Otherwise Files mode
-(`references/download-and-wait-protocol.md`). Say which one you use.
+Sotrics tools available → Connected mode (`../../shared/connected-mode.md`). Otherwise Files mode
+(`../../shared/download-and-wait-protocol.md`). Say which one you use.
 There is no MCP tool for Index Checker runs: Connected mode reads the free evidence below; the paid ASIN-scoped search
 and monitoring run in the app (`/index-checker`). Ask the user to run it there or do the manual search (Files mode).
 
@@ -62,6 +62,6 @@ Table: keyword, status, reason, evidence source and date, fix. Summary: indexed 
 Data gaps: keywords with no fresh evidence.
 
 ## Dashboard (final output)
-Build the result as a dashboard artifact in the Sotrics app look (`references/dashboard-style.md`). KPI cards: keywords
+Build the result as a dashboard artifact in the Sotrics app look (`../../shared/dashboard-style.md`). KPI cards: keywords
 checked, indexed, not indexed, unknown, lost. Sections: Keyword status table with evidence, Fix list, Unknown reasons,
 Data gaps.

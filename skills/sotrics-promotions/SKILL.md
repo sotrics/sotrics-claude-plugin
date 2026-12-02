@@ -10,8 +10,8 @@ SOP: Sotrics promotion P&L (same CM definitions as Pricing strategy and Expenses
 Question it answers: does this promotion make more money than not running it, and if not, what lift does it need?
 
 ## 0. Pick the mode
-Sotrics tools available → Connected mode (`references/connected-mode.md`). Otherwise Files mode
-(`references/download-and-wait-protocol.md`). Say which one you use. Nothing is created on Amazon.
+Sotrics tools available → Connected mode (`../../shared/connected-mode.md`). Otherwise Files mode
+(`../../shared/download-and-wait-protocol.md`). Say which one you use. Nothing is created on Amazon.
 
 ## 1. Intake (ask first, do not guess)
 1. Account, marketplace, product (one SKU per plan).
@@ -64,6 +64,6 @@ Recommended promotion(s) with verdict, P&L table baseline vs promotion (total an
 calendar of planned dates, eligibility reminders. Offer `record_action` after the seller sets it up. Data gaps.
 
 ## Dashboard (final output)
-Build the result as a dashboard artifact in the Sotrics app look (`references/dashboard-style.md`). KPI cards: verdict,
+Build the result as a dashboard artifact in the Sotrics app look (`../../shared/dashboard-style.md`). KPI cards: verdict,
 CM3 change vs baseline, break-even lift vs expected lift, promotion fee, units needed, stock cover. Sections: P&L baseline
 vs promotion, type comparison table, promotion calendar, past promotion discounts, data gaps.

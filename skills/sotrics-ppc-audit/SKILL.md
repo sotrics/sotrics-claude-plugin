@@ -5,11 +5,11 @@ description: Runs a Sotrics PPC audit in Connected mode (Sotrics MCP live data) 
 
 # Sotrics PPC Audit
 
-Before requesting any file, read `references/download-and-wait-protocol.md` and follow it exactly (request all files, 5-minute check loop, validate before analysing). Ask the intake questions before doing anything else. Never invent data; log gaps.
+Before requesting any file, read `../../shared/download-and-wait-protocol.md` and follow it exactly (request all files, 5-minute check loop, validate before analysing). Ask the intake questions before doing anything else. Never invent data; log gaps.
 
 ## 0. Pick the mode
-Sotrics tools available → Connected mode (`references/connected-mode.md`). Otherwise Files mode (section 2 files,
-`references/download-and-wait-protocol.md`). Ads API data may be "pending" in Sotrics: then the Ads part (campaigns, search
+Sotrics tools available → Connected mode (`../../shared/connected-mode.md`). Otherwise Files mode (section 2 files,
+`../../shared/download-and-wait-protocol.md`). Ads API data may be "pending" in Sotrics: then the Ads part (campaigns, search
 terms, placements) falls back to Files mode while sales, TACoS, CM2 and SQP still come from Sotrics. Say which mode each part uses.
 
 **Connected-mode data mapping (60 days)**
@@ -32,7 +32,7 @@ Goal: a full diagnosis of an Amazon Ads account, a costed cleanup, and a 60-day 
 2. Monthly ad budget and the brand's goal (profit, growth, ranking, launch).
 3. CM2 % per product if known (needed for ACoS ceilings). If not, list as a data gap.
 
-## 2. Files (follow references/download-and-wait-protocol.md)
+## 2. Files (follow ../../shared/download-and-wait-protocol.md)
 - Ads Bulk file, 60 days - required
 - SP Search Term Report, 60 days - required
 - Placement report, 60 days
@@ -64,4 +64,4 @@ One lever per target per 7 days.
 Offer the **sotrics-ppc-optimization** skill to execute and the **sotrics-ppc-reporting-and-tracking** skill to track results (it will ask the tracking duration).
 
 ## Dashboard (final output)
-Build the result as a dashboard artifact in the Sotrics app look (references/dashboard-style.md). Contents: KPI cards: spend, sales, ACoS, TACoS, wasted ad spend %, Top-of-Search share. Sections: Per-syntax table vs benchmark, Placement table, Structural issues, Costed cleanup (dollars per fix), New campaigns, Stabilise / Rebuild / Scale 60-day plan, Data gaps.
+Build the result as a dashboard artifact in the Sotrics app look (../../shared/dashboard-style.md). Contents: KPI cards: spend, sales, ACoS, TACoS, wasted ad spend %, Top-of-Search share. Sections: Per-syntax table vs benchmark, Placement table, Structural issues, Costed cleanup (dollars per fix), New campaigns, Stabilise / Rebuild / Scale 60-day plan, Data gaps.

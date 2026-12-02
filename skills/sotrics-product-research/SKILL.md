@@ -9,8 +9,8 @@ Sotrics tool: Product Pipeline → Market Analysis, Competitor Analysis, Segment
 Question it answers: is there enough demand, and room for a new seller, in this niche?
 
 ## 0. Pick the mode
-Sotrics tools available → Connected mode (`references/connected-mode.md`). Otherwise Files mode
-(`references/download-and-wait-protocol.md`). Say which one you use.
+Sotrics tools available → Connected mode (`../../shared/connected-mode.md`). Otherwise Files mode
+(`../../shared/download-and-wait-protocol.md`). Say which one you use.
 
 ## 1. Intake (ask first, do not guess)
 1. Marketplace and the niche / main search term (or the pipeline project name).
@@ -78,6 +78,6 @@ Offer next steps: `sotrics-review-intelligence`, `sotrics-ip-check`, `sotrics-of
 (e.g. `market_validated`, `rejected`) uses `set_research_status` only after the user's clear yes.
 
 ## Dashboard (final output)
-Build the result as a dashboard artifact in the Sotrics app look (`references/dashboard-style.md`). KPI cards: niche revenue / month,
+Build the result as a dashboard artifact in the Sotrics app look (`../../shared/dashboard-style.md`). KPI cards: niche revenue / month,
 average price, average reviews, top-3 share, HHI, criteria result. Sections: criteria tiers, opportunity signals, price segments,
 competitor table with profitability views, niche conversion, go / no-go with reasons, data gaps.

@@ -9,8 +9,8 @@ Sotrics tool: Review intelligence (`/review-intelligence`) and Product Pipeline 
 Question it answers: what do buyers love, hate and wish for, and where is this product worse than its category?
 
 ## 0. Pick the mode
-Sotrics tools available → Connected mode (`references/connected-mode.md`). Otherwise Files mode
-(`references/download-and-wait-protocol.md`). Say which one you use.
+Sotrics tools available → Connected mode (`../../shared/connected-mode.md`). Otherwise Files mode
+(`../../shared/download-and-wait-protocol.md`). Say which one you use.
 
 ## 1. Intake (ask first, do not guess)
 1. Marketplace and the child ASIN (own product, or a competitor in a pipeline project).
@@ -56,6 +56,6 @@ Top 5 complaints and top 5 likes with share and a real quote each, the gap table
 product / listing, data gaps. After the user agrees on a change, offer `record_action` (Action Log) with their yes.
 
 ## Dashboard (final output)
-Build the result as a dashboard artifact in the Sotrics app look (`references/dashboard-style.md`). KPI cards: reviews analysed,
+Build the result as a dashboard artifact in the Sotrics app look (`../../shared/dashboard-style.md`). KPI cards: reviews analysed,
 average rating, critical %, top complaint, top like, biggest category gap. Sections: topic table (ours vs category vs top 25%),
 gap findings, 6-month complaint trend, customer profile, competitor comparison matrix, improvement ideas, data gaps.

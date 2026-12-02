@@ -9,8 +9,8 @@ Sotrics tool: External traffic (`/external-traffic`, also Product Pipeline → E
 Question it answers: how much of this listing's demand comes from outside Amazon, from where, and how lasting is it?
 
 ## 0. Pick the mode
-Sotrics tools available → Connected mode (`references/connected-mode.md`). Otherwise Files mode
-(`references/download-and-wait-protocol.md`). Say which one you use.
+Sotrics tools available → Connected mode (`../../shared/connected-mode.md`). Otherwise Files mode
+(`../../shared/download-and-wait-protocol.md`). Say which one you use.
 
 ## 1. Intake (ask first, do not guess)
 1. Marketplace and the ASIN or the brand (own or competitor).
@@ -56,6 +56,6 @@ Visits range and share, top sources table, flags, timeline with spikes, Google d
 (e.g. a competitor's rank bought with deal traffic is fragile), data gaps. Logging a decision uses `record_action` after a clear yes.
 
 ## Dashboard (final output)
-Build the result as a dashboard artifact in the Sotrics app look (`references/dashboard-style.md`). KPI cards: external visits /
+Build the result as a dashboard artifact in the Sotrics app look (`../../shared/dashboard-style.md`). KPI cards: external visits /
 month (low-mid-high), % of total traffic, top source and its share, deal + coupon share, sources found, Google demand trend.
 Sections: sources table, category split, flags, 12-month timeline with BSR spikes, Google demand, data gaps.

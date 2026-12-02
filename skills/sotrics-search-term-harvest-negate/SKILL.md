@@ -11,8 +11,8 @@ root analysis, SotricsOS strategy presets for harvesting.
 Question it answers: which search terms should become exact keywords, which should be negated, and which words never belong.
 
 ## 0. Pick the mode
-Sotrics tools available → Connected mode (`references/connected-mode.md`). Otherwise Files mode
-(`references/download-and-wait-protocol.md`). If `get_search_terms` says the Ads API is pending, the search-term part uses
+Sotrics tools available → Connected mode (`../../shared/connected-mode.md`). Otherwise Files mode
+(`../../shared/download-and-wait-protocol.md`). If `get_search_terms` says the Ads API is pending, the search-term part uses
 Files mode while negatives already saved, the Never list and SQP still come from Sotrics. Say which mode each part uses.
 
 ## 1. Intake (ask first, do not guess)
@@ -76,6 +76,6 @@ spend across many terms is a phrase-negative or Never-list candidate (never a pr
    after the seller uploads, offer `record_action`.
 
 ## Dashboard (final output)
-Build the result as a dashboard artifact in the Sotrics app look (`references/dashboard-style.md`). KPI cards: spend, WAS %,
+Build the result as a dashboard artifact in the Sotrics app look (`../../shared/dashboard-style.md`). KPI cards: spend, WAS %,
 Real WAS %, $ wasted, terms to harvest, negative candidates. Sections: Harvest list, Negative candidates (with verdict),
 Protected terms with no-sale evidence, Never list, Roots, Bulk-upload file, Data gaps.

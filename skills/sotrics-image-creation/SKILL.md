@@ -6,12 +6,12 @@ description: Builds a Sotrics listing image set brief, prompts and compliance ch
 # Sotrics Image Creation (non-API SOP)
 
 ## 0. Pick the mode
-This workflow needs no data tool. If the Sotrics tools are available (Connected mode, `references/connected-mode.md`),
+This workflow needs no data tool. If the Sotrics tools are available (Connected mode, `../../shared/connected-mode.md`),
 read product facts with `get_products` and buyer topics, complaints and wishes with `get_review_intelligence` instead of
-asking for pasted reviews. Otherwise use Files mode (`references/download-and-wait-protocol.md`) and the inputs below.
+asking for pasted reviews. Otherwise use Files mode (`../../shared/download-and-wait-protocol.md`) and the inputs below.
 Say which one you use.
 
-Before requesting any file, read `references/download-and-wait-protocol.md` and follow it exactly (request all files, 5-minute check loop, validate before analysing). Ask the intake questions before doing anything else. Never invent data; log gaps.
+Before requesting any file, read `../../shared/download-and-wait-protocol.md` and follow it exactly (request all files, 5-minute check loop, validate before analysing). Ask the intake questions before doing anything else. Never invent data; log gaps.
 
 
 
@@ -48,4 +48,4 @@ Dimensions at least 1000px on the long side (2000px recommended), square-ish 1:1
 Table of the 9 slots with prompts, a checklist per generated image (pass/fail), and notes on what to regenerate. The user generates the images in their image tool of choice and sends them back for the compliance check.
 
 ## Dashboard (final output)
-Build the result as a dashboard artifact in the Sotrics app look (references/dashboard-style.md). Contents: Sections: Customer avatars, Complaint list, Competitor gaps, 9-slot image plan cards (slot, angle, buyer question, on-image text, prompt), Compliance checklist per image (pass/fail), Regenerate list.
+Build the result as a dashboard artifact in the Sotrics app look (../../shared/dashboard-style.md). Contents: Sections: Customer avatars, Complaint list, Competitor gaps, 9-slot image plan cards (slot, angle, buyer question, on-image text, prompt), Compliance checklist per image (pass/fail), Regenerate list.

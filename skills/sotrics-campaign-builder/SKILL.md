@@ -10,8 +10,8 @@ SOP: Launch Preparation and bulk Campaign builder, PPC benchmark register v1.
 Question it answers: which campaigns to create for this product, named and set up the Sotrics way, ready to upload.
 
 ## 0. Pick the mode
-Sotrics tools available → Connected mode (`references/connected-mode.md`). Otherwise Files mode
-(`references/download-and-wait-protocol.md`). There is no MCP tool for a builder plan: in Connected mode read the inputs
+Sotrics tools available → Connected mode (`../../shared/connected-mode.md`). Otherwise Files mode
+(`../../shared/download-and-wait-protocol.md`). There is no MCP tool for a builder plan: in Connected mode read the inputs
 with the tools below and build the plan here, or open `/campaign-builder?project=<id>&batch=<id>` in the app.
 If the Ads API is pending, existing campaigns come from the downloaded bulk file. Say which mode each part uses.
 
@@ -65,6 +65,6 @@ Start = today + the batch's start weeks. Flag keywords whose stems overlap a key
 4. A campaign counts as created only when Amazon returns its ID. After upload, offer `record_action` (after a yes).
 
 ## Dashboard (final output)
-Build the result as a dashboard artifact in the Sotrics app look (`references/dashboard-style.md`). KPI cards: campaigns,
+Build the result as a dashboard artifact in the Sotrics app look (`../../shared/dashboard-style.md`). KPI cards: campaigns,
 keywords, ASIN targets, total daily budget, errors, warnings. Sections: By objective, Campaign table, Duplicates and blocked
 keywords, Cross-negatives, Bulksheet download, Data gaps.

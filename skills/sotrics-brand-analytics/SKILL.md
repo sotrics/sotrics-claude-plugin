@@ -10,8 +10,8 @@ Question it answers: what does the whole marketplace search and click, and where
 Amazon's Data Protection Policy limits Brand Analytics data to the seller's own business use: never publish or resell it.
 
 ## 0. Pick the mode
-Sotrics tools available → Connected mode (`references/connected-mode.md`). Otherwise Files mode: Seller Central → Brand
-Analytics → Top Search Terms / Market Basket / Repeat Purchase / Search Catalog Performance, download CSV (`references/download-and-wait-protocol.md`). Say which one you use.
+Sotrics tools available → Connected mode (`../../shared/connected-mode.md`). Otherwise Files mode: Seller Central → Brand
+Analytics → Top Search Terms / Market Basket / Repeat Purchase / Search Catalog Performance, download CSV (`../../shared/download-and-wait-protocol.md`). Say which one you use.
 Brand Analytics needs Brand Registry; without it say so and stop.
 
 ## 1. Intake (ask first, do not guess)
@@ -52,6 +52,6 @@ Page with `cursor`; never guess the rest of a cut list.
 4. Data gaps: periods not loaded, failed loads with Amazon's reason.
 
 ## Dashboard (final output)
-Build the result as a dashboard artifact in the Sotrics app look (`references/dashboard-style.md`). KPI cards: terms
+Build the result as a dashboard artifact in the Sotrics app look (`../../shared/dashboard-style.md`). KPI cards: terms
 scanned, open terms, brand gaps per segment, repeat purchase %. Sections: term table, term-over-time chart, brand gap
 lists, basket pairs, own-ASIN funnel, data gaps.

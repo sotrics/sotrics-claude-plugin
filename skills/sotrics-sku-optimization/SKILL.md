@@ -8,8 +8,8 @@ description: Runs a Sotrics SKU optimization checkup (Combined Rank, priority ba
 Sotrics tool: Product health checkup (`/sku-optimization`). SOP: SKU Optimization SOP.
 
 ## 0. Pick the mode
-Sotrics tools available → Connected mode (`references/connected-mode.md`). Otherwise Files mode
-(`references/download-and-wait-protocol.md`, sections 1-5 below). Say which one you use. Modes can be mixed
+Sotrics tools available → Connected mode (`../../shared/connected-mode.md`). Otherwise Files mode
+(`../../shared/download-and-wait-protocol.md`, sections 1-5 below). Say which one you use. Modes can be mixed
 (e.g. LTSF report by hand).
 
 ### Connected-mode data mapping
@@ -26,7 +26,7 @@ Sotrics tools available → Connected mode (`references/connected-mode.md`). Oth
 Use the finished ranks and bands; do not re-rank. A rank is a priority inside the catalog, not a quality grade. Final
 keep / drop calls are saved on the `/sku-optimization` page (Action Log `health_checkup_decision`); no MCP tool saves them.
 
-Files mode: before requesting any file, read `references/download-and-wait-protocol.md` and follow it exactly (request all files, 5-minute check loop, validate before analysing). Ask the intake questions before doing anything else. Never invent data; log gaps.
+Files mode: before requesting any file, read `../../shared/download-and-wait-protocol.md` and follow it exactly (request all files, 5-minute check loop, validate before analysing). Ask the intake questions before doing anything else. Never invent data; log gaps.
 
 
 
@@ -35,7 +35,7 @@ Goal: a quarterly checkup of every SKU, ranked actions, and inventory decisions.
 ## 1. Intake
 Marketplace, scope (all or a category), period (default last quarter), constraint (cash, storage, or growth). The constraint decides which up to 3 metrics weigh the ranking.
 
-## 2. Files (follow references/download-and-wait-protocol.md)
+## 2. Files (follow ../../shared/download-and-wait-protocol.md)
 - Business Report by child ASIN (90 days)
 - Ads Bulk file + SP Search Term Report (90 days)
 - Inventory and LTSF reports
@@ -59,4 +59,4 @@ Landed cost > 30% of net revenue = CM1 problem. CM2 < 25% red. FBA Fee % > 25% f
 - Data gaps. Never guess missing costs.
 
 ## Dashboard (final output)
-Build the result as a dashboard artifact in the Sotrics app look (references/dashboard-style.md). Contents: KPI cards: SKUs by band (Protect and push, Near-winner, Low performer, Bleeder), CM2, TACoS, days of cover, LTSF exposure. Sections: SKU table (with FBA Fee % and Amazon Total Fees % columns) sortable by Combined Rank, Primary-issue breakdown, LTSF and liquidation list, Top actions by $ impact, Data gaps. Also deliver the Word doc and Excel.
+Build the result as a dashboard artifact in the Sotrics app look (../../shared/dashboard-style.md). Contents: KPI cards: SKUs by band (Protect and push, Near-winner, Low performer, Bleeder), CM2, TACoS, days of cover, LTSF exposure. Sections: SKU table (with FBA Fee % and Amazon Total Fees % columns) sortable by Combined Rank, Primary-issue breakdown, LTSF and liquidation list, Top actions by $ impact, Data gaps. Also deliver the Word doc and Excel.

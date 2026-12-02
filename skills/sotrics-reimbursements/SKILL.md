@@ -12,8 +12,8 @@ Words: always "reimbursements" (money back from Amazon), never "reinvestment".
 
 ## 0. Pick the mode
 No MCP tool returns claim candidates. Connected mode = open `/recovery` in the app (it runs the checks every 6 hours and
-"Check now"), plus `get_expenses` / `get_returns` for reimbursements already paid (`references/connected-mode.md`).
-Otherwise, or to audit by hand, Files mode (`references/download-and-wait-protocol.md`). Say which one you use.
+"Check now"), plus `get_expenses` / `get_returns` for reimbursements already paid (`../../shared/connected-mode.md`).
+Otherwise, or to audit by hand, Files mode (`../../shared/download-and-wait-protocol.md`). Say which one you use.
 
 ## 1. Intake (ask first, do not guess)
 1. Marketplace (windows are verified for **US only**; elsewhere every item is "Needs review" with no deadline).
@@ -62,7 +62,7 @@ gives back the case ID (6-15 digits); then status = Submitted. Never file for th
    costs, missing reports).
 
 ## Dashboard (final output)
-Build the result as a dashboard artifact in the Sotrics app look (`references/dashboard-style.md`). KPI cards: ready to
+Build the result as a dashboard artifact in the Sotrics app look (`../../shared/dashboard-style.md`). KPI cards: ready to
 file (count, estimated value), deadlines in 7 days, submitted, paid & reconciled (actual money only), window closed.
 Sections: claims by category (returns, inventory, removals), deadline list, case texts with copy buttons, data gaps.
 Estimates in grey, paid amounts in full colour.

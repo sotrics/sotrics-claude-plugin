@@ -10,8 +10,8 @@ Sotrics tool: Product Pipeline → Product Research → Offer Creation (`/produc
 price gives the best profit and return on the money needed to launch?
 
 ## 0. Pick the mode
-Sotrics tools available → Connected mode (`references/connected-mode.md`). Otherwise Files mode
-(`references/download-and-wait-protocol.md`). Say which one you use.
+Sotrics tools available → Connected mode (`../../shared/connected-mode.md`). Otherwise Files mode
+(`../../shared/download-and-wait-protocol.md`). Say which one you use.
 Connected mode: `get_research_project` returns the competitors (price, sales, sizes, fees) and the saved offer inputs. The offer
 results (size tier, fees, P&L, ROI) have **no MCP tool**: the person opens the tab above and shares the table, or Claude explains
 the saved inputs. Never recompute Sotrics' size tier or fee table.
@@ -60,6 +60,6 @@ budget, payback, ROI. Assumptions used (with source: typed / comparator / POE / 
 with Amazon). Saving offer inputs happens on the app tab; no MCP change tool exists for it.
 
 ## Dashboard (final output)
-Build the result as a dashboard artifact in the Sotrics app look (`references/dashboard-style.md`). KPI cards: comparator price and
+Build the result as a dashboard artifact in the Sotrics app look (`../../shared/dashboard-style.md`). KPI cards: comparator price and
 pack, best offer, its monthly P&L, its ROI, its size tier, return rate used. Sections: offer comparison table, P&L per offer chart,
 size-tier changes, assumptions, data gaps.

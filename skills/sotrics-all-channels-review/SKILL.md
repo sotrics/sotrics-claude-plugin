@@ -9,7 +9,7 @@ Sotrics tool: All channels (`/channels`) and Brand vision (`/brand-vision`). SOP
 Question it answers: how is the whole business doing, which channel carries it, and are we on track for the targets?
 
 ## 0. Pick the mode
-Sotrics tools available → Connected mode (`references/connected-mode.md`). Otherwise Files mode: one sales export per
+Sotrics tools available → Connected mode (`../../shared/connected-mode.md`). Otherwise Files mode: one sales export per
 channel (Amazon Business Report, eBay Transaction report, Etsy statement, Walmart / TikTok / Shopify order exports). Say which one you use.
 
 ## 1. Intake (ask first, do not guess)
@@ -47,6 +47,6 @@ Sotrics only calculates the split; it pays nobody.
 5. Actions: the channel to push or fix first, connections needing attention, missing costs that hide profit.
 
 ## Dashboard (final output)
-Build the result as a dashboard artifact in the Sotrics app look (`references/dashboard-style.md`). KPI cards: total sales,
+Build the result as a dashboard artifact in the Sotrics app look (`../../shared/dashboard-style.md`). KPI cards: total sales,
 known net profit, orders, ad spend, target progress %. Sections: channel share chart, channel table, target progress bars,
 partners' split, data gaps (channels without profit, not connected, limited access).

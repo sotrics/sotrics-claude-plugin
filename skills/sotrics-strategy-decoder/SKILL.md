@@ -8,8 +8,8 @@ description: Decodes how a competitor family gets its sales (traffic per variati
 Sotrics tool: Competitor strategy decoder (`/strategy-decoder`, Brand management). SOP: Sotrics strategy rules (keyword roles). Question it answers: how does this competitor get its sales, and what can we copy or attack?
 
 ## 0. Pick the mode
-Sotrics tools available → Connected mode (`references/connected-mode.md`). Otherwise Files mode
-(`references/download-and-wait-protocol.md`). Say which one you use.
+Sotrics tools available → Connected mode (`../../shared/connected-mode.md`). Otherwise Files mode
+(`../../shared/download-and-wait-protocol.md`). Say which one you use.
 There is **no MCP tool** for the decoder. Connected mode = the person opens `/strategy-decoder` in Sotrics (Load needs research.edit,
 6 loads per 10 min, not on demo accounts; US only for keyword ranks) and shares the result, plus the MCP reads below.
 
@@ -64,6 +64,6 @@ data gaps. The AI explanation in the app uses the organization's own AI key and 
 Rank tracker uses `add_tracked_keywords` only after a clear yes.
 
 ## Dashboard (final output)
-Build the result as a dashboard artifact in the Sotrics app look (`references/dashboard-style.md`). KPI cards: family revenue
+Build the result as a dashboard artifact in the Sotrics app look (`../../shared/dashboard-style.md`). KPI cards: family revenue
 (Sotrics only), sponsored share of impressions, ad aggression level, keywords by role, promotions in 12 months, loss-leader verdict.
 Sections: variations, keyword map, promotion timeline with BSR, findings, attack list, data gaps.

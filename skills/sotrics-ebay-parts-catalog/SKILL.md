@@ -10,7 +10,7 @@ Sotrics tool: eBay → Supplier catalog, Competitors, Bundle finder, Media Libra
 Question it answers: which parts are worth listing, who already sells them, and is everything ready to list (photos, fitment)?
 
 ## 0. Pick the mode
-This workflow needs Connected mode (`references/connected-mode.md`): the catalog, competitor reads and photo hosting live
+This workflow needs Connected mode (`../../shared/connected-mode.md`): the catalog, competitor reads and photo hosting live
 in Sotrics. Without it, ask the seller for the supplier price list and work only on the sheet (no competitor or fitment data).
 
 ## 1. Intake (ask first, do not guess)
@@ -53,6 +53,6 @@ in Sotrics. Without it, ask the seller for the supplier price list and work only
 4. Next steps: upload photos, build the bulk file, then approve in Sotrics.
 
 ## Dashboard (final output)
-Build the result as a dashboard artifact in the Sotrics app look (`references/dashboard-style.md`). KPI cards: parts in
+Build the result as a dashboard artifact in the Sotrics app look (`../../shared/dashboard-style.md`). KPI cards: parts in
 catalog, parts with positive profit, parts already sold by competitors, folders missing photos. Sections: shortlist table,
 competitor changes, readiness checklist, data gaps (estimates, rates not set, allowance used).

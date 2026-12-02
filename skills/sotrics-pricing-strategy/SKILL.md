@@ -9,8 +9,8 @@ Sotrics tool: Pricing strategy (`/pricing`, Table / Sheet view + Price what-if).
 Question it answers: what does each SKU earn per unit at this price, and is there room to move the price?
 
 ## 0. Pick the mode
-Sotrics tools available → Connected mode (`references/connected-mode.md`). Otherwise Files mode
-(`references/download-and-wait-protocol.md`). Say which one you use.
+Sotrics tools available → Connected mode (`../../shared/connected-mode.md`). Otherwise Files mode
+(`../../shared/download-and-wait-protocol.md`). Say which one you use.
 
 ## 1. Intake (ask first, do not guess)
 1. Account, marketplace, SKUs (all, a parent, or one SKU).
@@ -60,6 +60,6 @@ A value whose input is missing is "unavailable", never 0. Storage with no source
 4. Price changes are made by the seller in Seller Central; after a yes, offer `record_action` to log each one. Data gaps.
 
 ## Dashboard (final output)
-Build the result as a dashboard artifact in the Sotrics app look (`references/dashboard-style.md`). KPI cards: SKUs below
+Build the result as a dashboard artifact in the Sotrics app look (`../../shared/dashboard-style.md`). KPI cards: SKUs below
 10% net margin, SKUs losing money, average CM3 %, Buy Box not ours, SKUs above target TACoS. Sections: per-SKU pricing
 table grouped by parent, price position vs competitors, what-if ladder chart, test plan, data gaps.

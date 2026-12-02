@@ -10,8 +10,8 @@ SOP: PPC benchmark register v1, approved 2026-10-16. Stage thresholds are **[P] 
 Question it answers: what is each campaign for, what ACoS may it run at, and what is the first thing broken.
 
 ## 0. Pick the mode
-Sotrics tools available → Connected mode (`references/connected-mode.md`). Otherwise Files mode
-(`references/download-and-wait-protocol.md`). If the Ads API is pending, campaign numbers come from the bulk file while
+Sotrics tools available → Connected mode (`../../shared/connected-mode.md`). Otherwise Files mode
+(`../../shared/download-and-wait-protocol.md`). If the Ads API is pending, campaign numbers come from the bulk file while
 CM2 %, sales, SQP and rank still come from Sotrics. Say which mode each part uses.
 
 ## 1. Intake (ask first, do not guess)
@@ -70,6 +70,6 @@ status per metric, $ gap, diagnosis step and action, data gaps. Connected: chang
 `/ppc-benchmarks` (no MCP change tool for it); after the seller changes it, offer `record_action`.
 
 ## Dashboard (final output)
-Build the result as a dashboard artifact in the Sotrics app look (`references/dashboard-style.md`). KPI cards: campaigns
+Build the result as a dashboard artifact in the Sotrics app look (`../../shared/dashboard-style.md`). KPI cards: campaigns
 classified, unconfirmed suggestions, off target, total ACoS $ gap, WAS $ gap, margin unknown. Sections: Objective table,
 Register in use (with overrides), By objective roll-up, Diagnosis per campaign, Data gaps.

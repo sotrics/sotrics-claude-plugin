@@ -10,8 +10,8 @@ AI readiness + attribute builder). SOP: listing limits and readiness checks.
 Question it answers: what should the listing say so it is indexed for the right keywords and answers buyers' questions?
 
 ## 0. Pick the mode
-Sotrics tools available → Connected mode (`references/connected-mode.md`). Otherwise Files mode
-(`references/download-and-wait-protocol.md`). Say which one you use.
+Sotrics tools available → Connected mode (`../../shared/connected-mode.md`). Otherwise Files mode
+(`../../shared/download-and-wait-protocol.md`). Say which one you use.
 No MCP tool returns the listing text, keyword juice or Amazon's attribute list: read them in the app pages above, or copy
 the live listing from the product page / ask the user to paste it.
 
@@ -68,6 +68,6 @@ guarantees, competitor names); never exceed a limit; keep the brand first in the
 Connected: after the seller applies it, offer `record_action` (clear yes first) so impact checks can read it.
 
 ## Dashboard (final output)
-Build the result as a dashboard artifact in the Sotrics app look (`references/dashboard-style.md`). KPI cards: title
+Build the result as a dashboard artifact in the Sotrics app look (`../../shared/dashboard-style.md`). KPI cards: title
 length, bullets filled, backend bytes used, high-volume keywords in title %, opportunities flagged, keyword juice (Connected
 only). Sections: Before / after, Placement map, Opportunities, Attribute fill, Checks, Change file download, Data gaps.

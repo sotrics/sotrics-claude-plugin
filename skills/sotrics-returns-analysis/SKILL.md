@@ -9,8 +9,8 @@ Sotrics tool: Returns and refunds (`/returns`). SOP: Sotrics returns page + buil
 Question it answers: what is coming back, why, what does it cost, and what do we fix first?
 
 ## 0. Pick the mode
-Sotrics tools available → Connected mode (`references/connected-mode.md`). Otherwise Files mode
-(`references/download-and-wait-protocol.md`). Say which one you use.
+Sotrics tools available → Connected mode (`../../shared/connected-mode.md`). Otherwise Files mode
+(`../../shared/download-and-wait-protocol.md`). Say which one you use.
 
 ## 1. Intake (ask first, do not guess)
 1. Account, marketplace, products (all or a list).
@@ -61,6 +61,6 @@ so older detail is gone by design.
    resolve with a note); the rule limit itself is changed in the app (Alerts → rules). Log fixes with `record_action`. Data gaps.
 
 ## Dashboard (final output)
-Build the result as a dashboard artifact in the Sotrics app look (`references/dashboard-style.md`). KPI cards: refund
+Build the result as a dashboard artifact in the Sotrics app look (`../../shared/dashboard-style.md`). KPI cards: refund
 units, refund amount, return rate, refunds % of sales (each vs previous period), products above 8%. Sections: weekly
 return-rate chart, product table, reasons with themes, fix list, reimbursements received, data gaps.

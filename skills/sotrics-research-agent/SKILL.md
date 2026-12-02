@@ -10,7 +10,7 @@ Sotrics tool: R&D Agent (`/research-automation`), Product Ideation, Product pipe
 Question it answers: which keywords turn into a validated product with an offer and landed cost, and why?
 
 ## 0. Pick the mode
-Connected mode only (`references/connected-mode.md`): runs happen inside Sotrics. Without it, use `sotrics-product-research`
+Connected mode only (`../../shared/connected-mode.md`): runs happen inside Sotrics. Without it, use `sotrics-product-research`
 in Files mode instead.
 
 ## 1. Intake (ask first, do not guess)
@@ -55,6 +55,6 @@ A rejection always carries its category; never present a rejected product as val
 4. For rejected: the category and the number that failed; offer a free `recheck` only if the user wants other limits.
 
 ## Dashboard (final output)
-Build the result as a dashboard artifact in the Sotrics app look (`references/dashboard-style.md`). KPI cards: runs
+Build the result as a dashboard artifact in the Sotrics app look (`../../shared/dashboard-style.md`). KPI cards: runs
 running, needs you, validated, rejected, credit used today vs limit. Sections: runs table, validated products with offers,
 decisions waiting, rejection reasons, data gaps.

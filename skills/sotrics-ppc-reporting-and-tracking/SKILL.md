@@ -5,11 +5,11 @@ description: Runs Sotrics PPC reporting and tracking in Connected mode (Sotrics 
 
 # Sotrics PPC Reporting and Tracking
 
-Before requesting any file, read `references/download-and-wait-protocol.md` and follow it exactly (request all files, 5-minute check loop, validate before analysing). Ask the intake questions before doing anything else. Never invent data; log gaps.
+Before requesting any file, read `../../shared/download-and-wait-protocol.md` and follow it exactly (request all files, 5-minute check loop, validate before analysing). Ask the intake questions before doing anything else. Never invent data; log gaps.
 
 ## 0. Pick the mode (ask the FIRST QUESTION below before anything else)
-Sotrics tools available → Connected mode (`references/connected-mode.md`). Otherwise Files mode (section 1 files,
-`references/download-and-wait-protocol.md`). Ads API data may be "pending" in Sotrics: then the Ads part (spend, ACoS,
+Sotrics tools available → Connected mode (`../../shared/connected-mode.md`). Otherwise Files mode (section 1 files,
+`../../shared/download-and-wait-protocol.md`). Ads API data may be "pending" in Sotrics: then the Ads part (spend, ACoS,
 search terms) falls back to Files mode each cycle while sales, TACoS denominator, P&L, SQP, stock and rank come from Sotrics.
 Say which mode each part uses, and label every figure with its source.
 
@@ -38,7 +38,7 @@ State the answer back in one line: *"Tracking <scope> for <N> weeks, <start> to 
 
 Also ask: product or whole catalog, target TACoS (default = CM2 / 3), and CM2 %.
 
-## 1. Files (follow references/download-and-wait-protocol.md), refreshed each reporting cycle
+## 1. Files (follow ../../shared/download-and-wait-protocol.md), refreshed each reporting cycle
 - Ads Bulk file and SP Search Term Report for the week
 - Business Report by child ASIN (sessions, units, sales)
 - SQP report (Brand Analytics) for main keywords
@@ -84,4 +84,4 @@ At week N: trend charts for every scorecard metric, before/after vs week 1, acti
 - [ ] Next cycle date set (5-minute timers apply only while files are processing)
 
 ## Dashboard (final output)
-Build the result as a dashboard artifact in the Sotrics app look (references/dashboard-style.md). Contents: Header shows tracking window and week k of N. KPI cards: ACoS, TACoS vs target, wasted ad spend %, CM2/CM3, days of cover. Sections: Weekly tracking table (all weeks), Trend charts, Scorecard with red/amber/green, Wins and problems, Actions taken and their effect, Actions next week, Data gaps.
+Build the result as a dashboard artifact in the Sotrics app look (../../shared/dashboard-style.md). Contents: Header shows tracking window and week k of N. KPI cards: ACoS, TACoS vs target, wasted ad spend %, CM2/CM3, days of cover. Sections: Weekly tracking table (all weeks), Trend charts, Scorecard with red/amber/green, Wins and problems, Actions taken and their effect, Actions next week, Data gaps.

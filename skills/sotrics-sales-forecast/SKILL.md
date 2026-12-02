@@ -9,8 +9,8 @@ Sotrics tool: Sales forecast (`/supply-chain/sales-forecast`). SOP: Sotrics fore
 Question it answers: how many units will this product sell each month, will stock last, and what must be ordered when.
 
 ## 0. Pick the mode
-Sotrics tools available → Connected mode (`references/connected-mode.md`). Otherwise Files mode
-(`references/download-and-wait-protocol.md`). Say which one you use.
+Sotrics tools available → Connected mode (`../../shared/connected-mode.md`). Otherwise Files mode
+(`../../shared/download-and-wait-protocol.md`). Say which one you use.
 There is **no MCP tool for the finished plan**. The full plan (POE seasonality, Keepa competitors, stress test, 12-month cash)
 lives on the app page `/supply-chain/sales-forecast`. Connected mode reads the inputs from Sotrics and applies the template;
 tell the user the app page is the source of truth when both exist.
@@ -63,6 +63,6 @@ A month with a stockout in the history is a bad shape month: say so and suggest 
 Month table (CSV/Excel), suggested orders list, assumptions table with sources, warnings (bad anchor, ads missing, no costs).
 
 ## Dashboard (final output)
-Build the result as a dashboard artifact in the Sotrics app look (`references/dashboard-style.md`). KPI cards: units next
+Build the result as a dashboard artifact in the Sotrics app look (`../../shared/dashboard-style.md`). KPI cards: units next
 12 months, peak month, first stockout month, units to order, CM3 next 12 months. Sections: Forecast vs last year line chart,
 Month table, Stock line with the 28-day floor, Suggested orders, Profit by month, Cash timing, Assumptions, Data gaps.

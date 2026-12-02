@@ -10,8 +10,8 @@ definitions + SKU Optimization margin flags.
 Question it answers: how much did we really make, per period and per product, and what changed it?
 
 ## 0. Pick the mode
-Sotrics tools available → Connected mode (`references/connected-mode.md`). Otherwise Files mode
-(`references/download-and-wait-protocol.md`). Say which one you use. Ads data pending → ad rows come from Files mode.
+Sotrics tools available → Connected mode (`../../shared/connected-mode.md`). Otherwise Files mode
+(`../../shared/download-and-wait-protocol.md`). Say which one you use. Ads data pending → ad rows come from Files mode.
 
 ## 1. Intake (ask first, do not guess)
 1. Seller account and marketplace, or "all marketplaces" (then everything is in USD).
@@ -70,7 +70,7 @@ only from the Ads report. Without costs, stop at net revenue and Amazon fees and
 5. Data gaps.
 
 ## Dashboard (final output)
-Build the result as a dashboard artifact in the Sotrics app look (`references/dashboard-style.md`). KPI cards: sales,
+Build the result as a dashboard artifact in the Sotrics app look (`../../shared/dashboard-style.md`). KPI cards: sales,
 net revenue, Amazon fees, CM2 and gross margin %, CM3 and margin %, ROI, refund %, each with change vs the previous
 period. Sections: P&L table by period, profit bridge chart, per-product P&L sortable by CM2/CM3, flagged products,
 account-level fees, data gaps (missing costs, Ads pending, currency notes).

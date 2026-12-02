@@ -10,8 +10,8 @@ Search (ppubs.uspto.gov), both free and public. Question it answers: could this 
 **Always say: "A screening aid, not legal advice. Confirm with a trademark or patent attorney before you file or launch."**
 
 ## 0. Pick the mode
-Sotrics tools available → Connected mode (`references/connected-mode.md`). Otherwise Files mode
-(`references/download-and-wait-protocol.md`). Say which one you use.
+Sotrics tools available → Connected mode (`../../shared/connected-mode.md`). Otherwise Files mode
+(`../../shared/download-and-wait-protocol.md`). Say which one you use.
 Connected mode: `get_product_pipeline` shows each project's trademark and patent risk badge and check date. There is **no MCP tool**
 to run a check or read every mark: the person runs it on the tab above (research.edit, 12 runs / min) and shares the result.
 Files mode: Claude searches tmsearch.uspto.gov and ppubs.uspto.gov in the user's browser (read only, one search at a time,
@@ -70,6 +70,6 @@ top matches with number, title, owner, estimated expiry, link. Overall risk = th
 Moving the project to `rejected` uses `set_research_status` only after a clear yes.
 
 ## Dashboard (final output)
-Build the result as a dashboard artifact in the Sotrics app look (`references/dashboard-style.md`). KPI cards: trademark risk, patent
+Build the result as a dashboard artifact in the Sotrics app look (`../../shared/dashboard-style.md`). KPI cards: trademark risk, patent
 risk, terms checked, live marks in your class, active utility patents, active design patents. Sections: term verdicts, marks table,
 patent table, keywords to keep out of the listing, disclaimer, data gaps.

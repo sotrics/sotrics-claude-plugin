@@ -9,8 +9,8 @@ Sotrics tool: Competitor tracker (`/competitors`), alerts category Competitor. S
 Question it answers: what did the competitors of my product change, and does any change need an answer from me?
 
 ## 0. Pick the mode
-Sotrics tools available → Connected mode (`references/connected-mode.md`). Otherwise Files mode
-(`references/download-and-wait-protocol.md`). Say which one you use.
+Sotrics tools available → Connected mode (`../../shared/connected-mode.md`). Otherwise Files mode
+(`../../shared/download-and-wait-protocol.md`). Say which one you use.
 
 ## 1. Intake (ask first, do not guess)
 1. Marketplace and our ASIN (or all our products).
@@ -63,6 +63,6 @@ Change timeline (date, competitor, type, before → after), changes that matter 
 Updating an alert's status uses `update_alert` and logging a response uses `record_action`, each only after a clear yes.
 
 ## Dashboard (final output)
-Build the result as a dashboard artifact in the Sotrics app look (`references/dashboard-style.md`). KPI cards: competitors tracked,
+Build the result as a dashboard artifact in the Sotrics app look (`../../shared/dashboard-style.md`). KPI cards: competitors tracked,
 changes in period, price drops, deals started, listing changes, open competitor alerts. Sections: change timeline, price vs our price
 chart, changes that matter, suggested answers, data gaps.

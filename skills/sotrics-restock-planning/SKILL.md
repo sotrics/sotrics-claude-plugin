@@ -10,8 +10,8 @@ SOP: Sotrics inventory planning sheet + Forecasting Phase 3.
 Question it answers: which products need an order now, how many units, and by when.
 
 ## 0. Pick the mode
-Sotrics tools available → Connected mode (`references/connected-mode.md`). Otherwise Files mode
-(`references/download-and-wait-protocol.md`). Say which one you use. Read-only towards Amazon: you deliver a reorder list,
+Sotrics tools available → Connected mode (`../../shared/connected-mode.md`). Otherwise Files mode
+(`../../shared/download-and-wait-protocol.md`). Say which one you use. Read-only towards Amazon: you deliver a reorder list,
 the seller places the orders.
 
 ## 1. Intake (ask first, do not guess)
@@ -73,7 +73,7 @@ Reorder list (SKU, ASIN, status, days of cover, stockout date, order-by date, or
 a CSV of the same, and the assumptions used (lead time source, velocity window).
 
 ## Dashboard (final output)
-Build the result as a dashboard artifact in the Sotrics app look (`references/dashboard-style.md`). KPI cards: SKUs to
+Build the result as a dashboard artifact in the Sotrics app look (`../../shared/dashboard-style.md`). KPI cards: SKUs to
 reorder now, SKUs at low-inventory-fee risk, units to order, earliest stockout date, overstocked SKUs. Sections: Reorder
 list (status colour), Stock timeline per flagged product, Open POs and inbound, Overstock, No-sales SKUs, Assumptions,
 Data gaps.

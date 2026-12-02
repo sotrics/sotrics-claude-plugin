@@ -10,8 +10,8 @@ SOP: DataDive-parity MKL (verified 19 Oct 2026), keyword criteria (Sotrics rule 
 Question it answers: which keywords really belong to this product, how big the niche is, and how strong the competitors are on them.
 
 ## 0. Pick the mode
-Sotrics tools available → Connected mode (`references/connected-mode.md`). Otherwise Files mode
-(`references/download-and-wait-protocol.md`). Say which one you use.
+Sotrics tools available → Connected mode (`../../shared/connected-mode.md`). Otherwise Files mode
+(`../../shared/download-and-wait-protocol.md`). Say which one you use.
 
 ## 1. Intake (ask first, do not guess)
 1. Marketplace and product. Connected: which research project (`get_product_pipeline`). Files: 5-10 competitor ASINs.
@@ -78,6 +78,6 @@ No ★ main keyword = the main-keyword rows fail with a note. Each row: pass / w
 Connected: offer `add_tracked_keywords` for the top relevant keywords only after a clear yes.
 
 ## Dashboard (final output)
-Build the result as a dashboard artifact in the Sotrics app look (`references/dashboard-style.md`). KPI cards: relevant
+Build the result as a dashboard artifact in the Sotrics app look (`../../shared/dashboard-style.md`). KPI cards: relevant
 keywords, total relevant volume, big / small keyword counts, market depth %, criteria passed. Sections: Criteria checklist,
 Master Keyword List, Outliers, Roots, Competitor capture, Data gaps.

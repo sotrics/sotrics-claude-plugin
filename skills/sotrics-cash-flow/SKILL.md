@@ -10,8 +10,8 @@ and the purchase-order rules.
 Question it answers: how much cash will be in the bank each week or month, and when is it lowest.
 
 ## 0. Pick the mode
-Sotrics tools available → Connected mode (`references/connected-mode.md`). Otherwise Files mode
-(`references/download-and-wait-protocol.md`). Say which one you use.
+Sotrics tools available → Connected mode (`../../shared/connected-mode.md`). Otherwise Files mode
+(`../../shared/download-and-wait-protocol.md`). Say which one you use.
 
 ## 1. Intake (ask first, do not guess)
 1. Cash in the bank today (the opening balance). Without it there is no running balance, only net flows; say so.
@@ -61,7 +61,7 @@ Period table (CSV/Excel), lowest point, gap causes, options with their new lowes
 ad budget source).
 
 ## Dashboard (final output)
-Build the result as a dashboard artifact in the Sotrics app look (`references/dashboard-style.md`). KPI cards: cash today,
+Build the result as a dashboard artifact in the Sotrics app look (`../../shared/dashboard-style.md`). KPI cards: cash today,
 lowest balance and when, Amazon payouts next 30 days, PO payments due next 30 days, ad budget per month. Sections:
 Balance line chart (actual vs projected), Period table, PO payment schedule (deposit / balance, paid / due), Manual items,
 Options to close a gap, Assumptions, Data gaps.

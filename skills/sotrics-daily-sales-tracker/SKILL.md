@@ -9,8 +9,8 @@ Sotrics tool: Reporting & tracking (`/tracking`). SOP: Sotrics tracking sheet, m
 Question it answers: day by day (or week / month), is this product on pace, and what changed?
 
 ## 0. Pick the mode
-Sotrics tools available → Connected mode (`references/connected-mode.md`). Otherwise Files mode
-(`references/download-and-wait-protocol.md`). Say which one you use. Ads API pending → the PPC columns come from files.
+Sotrics tools available → Connected mode (`../../shared/connected-mode.md`). Otherwise Files mode
+(`../../shared/download-and-wait-protocol.md`). Say which one you use. Ads API pending → the PPC columns come from files.
 
 ## 1. Intake (ask first, do not guess)
 1. Account, marketplace, and product (child ASIN, parent, or all products).
@@ -61,6 +61,6 @@ Keep unsynced days empty, never zero. Exclude today and partial weeks.
 3. CSV/Excel copy of the table. Data gaps per column group.
 
 ## Dashboard (final output)
-Build the result as a dashboard artifact in the Sotrics app look (`references/dashboard-style.md`). KPI cards: sales,
+Build the result as a dashboard artifact in the Sotrics app look (`../../shared/dashboard-style.md`). KPI cards: sales,
 units, sessions, listing CVR, ACoS, TACoS, CM3 per unit, page-1 keywords (latest period vs previous). Sections:
 multi-metric trend chart (max 5 lines), the tracker table with change arrows, notes with dated events, data gaps.

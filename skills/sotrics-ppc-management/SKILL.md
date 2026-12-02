@@ -14,8 +14,8 @@ This skill is the routine. The deep work is done by the specialist skills it cal
 `sotrics-ppc-objectives-targets`, `sotrics-ppc-audit`, `sotrics-ppc-reporting-and-tracking`, `sotrics-dayparting-analysis`.
 
 ## 0. Pick the mode
-Sotrics tools available → Connected mode (`references/connected-mode.md`). Otherwise Files mode
-(`references/download-and-wait-protocol.md`). If the Ads API is pending in Sotrics, the ads part uses Files mode while
+Sotrics tools available → Connected mode (`../../shared/connected-mode.md`). Otherwise Files mode
+(`../../shared/download-and-wait-protocol.md`). If the Ads API is pending in Sotrics, the ads part uses Files mode while
 sales, TACoS, stock and rank still come from Sotrics. Say which mode each part uses.
 
 ## 1. Intake (ask first, do not guess)
@@ -65,7 +65,7 @@ Order matters: fix the earliest broken step first (traffic → waste → visibil
 - Read-only on Amazon: the seller uploads the bulk file. Missing data is a data gap, never a zero.
 
 ## Dashboard (final output)
-Build the result as a dashboard artifact in the Sotrics app look (`references/dashboard-style.md`). KPI cards: spend, ad sales,
+Build the result as a dashboard artifact in the Sotrics app look (`../../shared/dashboard-style.md`). KPI cards: spend, ad sales,
 ACoS vs target, TACoS, wasted spend %, campaigns out of budget. Sections: Do today / Watch / Fine (daily), Last week's changes
 and their result, This round's change list (campaign, target, lever, old, new, reason, rule), Bulk-upload file, Next round date,
 Data gaps.

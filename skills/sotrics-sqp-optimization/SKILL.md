@@ -10,8 +10,8 @@ and share benchmark from the PPC benchmark register v1, SQP targets from `sotric
 Question it answers: on each search query, where does the product lose the shopper: not seen, seen but not clicked, or clicked but not bought?
 
 ## 0. Pick the mode
-Sotrics tools available → Connected mode (`references/connected-mode.md`). Otherwise Files mode
-(`references/download-and-wait-protocol.md`). SQP comes from Brand Analytics, not the Ads API, so it works in Connected mode
+Sotrics tools available → Connected mode (`../../shared/connected-mode.md`). Otherwise Files mode
+(`../../shared/download-and-wait-protocol.md`). SQP comes from Brand Analytics, not the Ads API, so it works in Connected mode
 even while Ads data is pending; only the PPC columns (ad spend, ad CTR / CVR) then come from the downloaded Search Term Report.
 Say which mode each part uses.
 
@@ -64,6 +64,6 @@ opportunity, funnel gap, fix), top 10 actions with owner skill, data gaps. Conne
 can add opportunity queries to the Rank tracker; after changes are made, offer `record_action`.
 
 ## Dashboard (final output)
-Build the result as a dashboard artifact in the Sotrics app look (`references/dashboard-style.md`). KPI cards: queries,
+Build the result as a dashboard artifact in the Sotrics app look (`../../shared/dashboard-style.md`). KPI cards: queries,
 opportunities, impression share, purchase share, our vs market CTR, our vs market CVR. Sections: Funnel (impression → click →
 cart → purchase share), Gap breakdown, Opportunity queries, Query table, Top actions, Week-over-week movers, Data gaps.

@@ -11,8 +11,8 @@ SOP: launch normalization (LST-02-R14, any-order rule), SV tags (PPC benchmarks 
 Question it answers: which keywords to attack first, with which campaigns, and what the launch costs in ads.
 
 ## 0. Pick the mode
-Sotrics tools available → Connected mode (`references/connected-mode.md`). Otherwise Files mode
-(`references/download-and-wait-protocol.md`). Say which one you use.
+Sotrics tools available → Connected mode (`../../shared/connected-mode.md`). Otherwise Files mode
+(`../../shared/download-and-wait-protocol.md`). Say which one you use.
 No MCP tool returns the batch plan: read finished batches on the Batches tab; the plan below is rebuilt from the rules.
 
 ## 1. Intake (ask first, do not guess)
@@ -77,6 +77,6 @@ batch budgets only; the cash-flow simulation and break-even need Sotrics.
 5. Open questions (VHSV Ranking vs Market Share, unconfirmed relevance) and data gaps.
 
 ## Dashboard (final output)
-Build the result as a dashboard artifact in the Sotrics app look (`references/dashboard-style.md`). KPI cards: keyword
+Build the result as a dashboard artifact in the Sotrics app look (`../../shared/dashboard-style.md`). KPI cards: keyword
 groups, launch keywords, batches, campaigns, daily budget at peak, launch PPC total. Sections: Batch timeline, Campaign
 table, Normalized groups, Overlap flags, Budget, Open questions, Data gaps.

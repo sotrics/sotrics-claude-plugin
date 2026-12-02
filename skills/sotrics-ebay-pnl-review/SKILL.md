@@ -10,8 +10,8 @@ SOP: Sotrics eBay profit rules.
 Question it answers: what did the eBay store really earn, per period and per product, and how sure are those numbers?
 
 ## 0. Pick the mode
-Sotrics tools available → Connected mode (`references/connected-mode.md`). Otherwise Files mode
-(`references/download-and-wait-protocol.md`, eBay section below). Say which one you use.
+Sotrics tools available → Connected mode (`../../shared/connected-mode.md`). Otherwise Files mode
+(`../../shared/download-and-wait-protocol.md`, eBay section below). Say which one you use.
 eBay is a channel of its own: an account can be eBay-only. Check `get_connected_channels` first, never answer
 "not connected" because Amazon is missing.
 
@@ -67,6 +67,6 @@ give refunds. Product cost only from the seller's sheet. Anything you cannot tie
 5. Data gaps.
 
 ## Dashboard (final output)
-Build the result as a dashboard artifact in the Sotrics app look (`references/dashboard-style.md`). KPI cards: sales, net
+Build the result as a dashboard artifact in the Sotrics app look (`../../shared/dashboard-style.md`). KPI cards: sales, net
 revenue, eBay fees, ad spend, CM2, net profit and margin, each with its basis tag and change vs the previous period.
 Sections: P&L by period, profit bridge, products table (losses red), completeness (pending / missing), data gaps.
