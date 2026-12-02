@@ -28,6 +28,12 @@ In Claude, open **Plugins**, find **Sotrics** in the directory and select **Add*
 - Your Sotrics password and your Amazon keys are never shared with Claude. Sign-in uses OAuth.
 - Privacy policy: https://app.sotrics.com/legal/privacy
 
+## External services
+
+Besides the Sotrics connector, one skill contacts an outside service: `sotrics-ip-check` searches the public USPTO trademark
+(tmsearch.uspto.gov) and patent (USPTO Patent Public Search) databases for the product terms you give it. No account data is sent.
+In Files mode, reports are downloaded from your own Seller Central, Ads console or marketplace seller hub in your browser.
+
 ## Skills
 
 PPC and advertising, keywords and listings, product research and sourcing, finance and inventory, brand and company, and
