@@ -24,7 +24,7 @@ Sotrics tools available → Connected mode (the shared Connected Mode guide). Ot
 | Missing landed costs | `update_product_costs` | only after the user's clear yes |
 | Saved landed costs per SKU (find gaps first) | `get_product_costs` | read before proposing `update_product_costs` |
 Use the finished ranks and bands; do not re-rank. A rank is a priority inside the catalog, not a quality grade. Final
-keep / drop calls are saved on the  page (Action Log `health_checkup_decision`); no MCP tool saves them.
+keep / drop calls are saved on the SKU optimization page in the Sotrics app (Action Log `health_checkup_decision`); no MCP tool saves them.
 
 Files mode: before requesting any file, read the shared report files protocol and follow it exactly (request all files, 5-minute check loop, validate before analysing). Ask the intake questions before doing anything else. Never invent data; log gaps.
 

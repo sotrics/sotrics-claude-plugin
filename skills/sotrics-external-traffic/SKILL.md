@@ -24,7 +24,7 @@ Sotrics tools available → Connected mode (the shared Connected Mode guide). Ot
 | Google demand outside Amazon | in `get_external_traffic` | Glimpse data export file (Google Trends add-on) | Optional |
 | Real outside traffic of OWN listings | — | Amazon Attribution report CSV (Ads console → Attribution) | Optional, own ASINs only |
 | BSR history for spikes | `get_competitor_history` (pipeline competitor) | Keepa CSV (BSR, 12 months) | Optional |
-`get_external_traffic` only reads stored lookups; it never buys data. A new lookup (paid, research.edit, not on demo accounts, capped
+`get_external_traffic` only reads stored lookups; it never buys data. A new lookup (paid, needs edit access, not on demo accounts, capped
 per day) is the **Lookup** button on the External traffic page; weekly tracking is the **Track** button. No stored lookup = say so and
 offer the app button or Files mode. Visit estimates (page visitors × click-out rate) **need Sotrics**: in Files mode use only the
 visits or shares in the file and say the rest is not available without Sotrics.

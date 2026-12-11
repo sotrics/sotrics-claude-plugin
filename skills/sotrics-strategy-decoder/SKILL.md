@@ -10,7 +10,7 @@ Sotrics tool: Competitor strategy decoder (Brand management). SOP: Sotrics strat
 ## 0. Pick the mode
 Sotrics tools available → Connected mode (the shared Connected Mode guide). Otherwise Files mode
 (the shared report files protocol). Say which one you use.
-There is **no MCP tool** for the decoder. Connected mode = the person opens  in Sotrics (Load needs research.edit,
+There is **no MCP tool** for the decoder. Connected mode = the person opens the Strategy decoder page in the Sotrics app (Load needs edit access,
 6 loads per 10 min, not on demo accounts; US only for keyword ranks) and shares the result, plus the MCP reads below.
 
 ## 1. Intake (ask first, do not guess)

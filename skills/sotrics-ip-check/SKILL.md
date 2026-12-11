@@ -13,7 +13,7 @@ Search, both free and public. Question it answers: could this name, keyword or p
 Sotrics tools available → Connected mode (the shared Connected Mode guide). Otherwise Files mode
 (the shared report files protocol). Say which one you use.
 Connected mode: `get_product_pipeline` shows each project's trademark and patent risk badge and check date. There is **no MCP tool**
-to run a check or read every mark: the person runs it on the tab above (research.edit, 12 runs / min) and shares the result.
+to run a check or read every mark: the person runs it on the tab above (needs edit access, 12 runs / min) and shares the result.
 Files mode: Claude searches the USPTO trademark search and USPTO Patent Public Search in the user's browser (read only, one search at a time,
 at most 5 tabs) or the user pastes the results. Google Patents may be opened by the user for reading; never call its API.
 

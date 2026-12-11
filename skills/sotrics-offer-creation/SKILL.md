@@ -19,14 +19,14 @@ the saved inputs. Never recompute Sotrics' size tier or fee table.
 ## 1. Intake (ask first, do not guess)
 1. The pipeline project, or in Files mode the comparator ASIN, its price, monthly sales, pack size, package size and weight.
 2. Offers to compare (2–5): pack size and price each; daily sales per offer (default = comparator monthly sales ÷ 30).
-3. Costs: product cost per kg and freight per kg (Sotrics defaults $2.20 / kg and $2.50 / chargeable kg), or the supplier quote.
+3. Costs: product cost per kg and freight per kg (Sotrics defaults 2.20 USD per kg and 2.50 USD per chargeable kg), or the supplier quote.
 4. Ad method: target TACoS (default) or the sheet's ACoS on the PPC share of orders. Sheet mode (exact sheet copy) yes / no.
 
 ## 2. Data
 | Need | Connected mode (tool) | Files mode (source) | Required? |
 |---|---|---|---|
 | Main comparator (price, sales, title, sizes) | `get_research_project` (`projectId`) | Comparator listing facts the user gives, or an Xray / pipeline export | Yes |
-| Missing comparator size | app button "Fill missing sizes" (Catalog API, research.edit + sp.read) | user reads it from the listing or Keepa | Yes |
+| Missing comparator size | app button "Fill missing sizes" (uses the Amazon catalog lookup; needs edit access in Sotrics) | user reads it from the listing or Keepa | Yes |
 | FBA fee and size tier per offer | Offer Creation tab results | Amazon FBA Revenue Calculator (Seller Central), one entry per offer box | Yes |
 | Niche return rate | newest POE fetch (shown on the tab) | Product Opportunity Explorer niche page "Return Rate (Past 360 days)" | Optional (default 1%) |
 | Referral rate | category from the project | Amazon referral fee page for the category | Yes |
