@@ -5,13 +5,13 @@ description: "Reviews organic and sponsored keyword rank movement for a product 
 
 # Sotrics Rank Tracking
 
-Sotrics tool: Rank tracker (`/rank-tracker`), Sotrics Rank Collector extension. SOP: Rank tracker rules,
+Sotrics tool: Rank tracker, Sotrics Rank Collector extension. SOP: Rank tracker rules,
 built-in rank alerts (Smart alerts).
 Question it answers: where does the product rank for its keywords, what moved, and why.
 
 ## 0. Pick the mode
-Sotrics tools available → Connected mode (`../../shared/connected-mode.md`). Otherwise Files mode
-(`../../shared/download-and-wait-protocol.md`). Say which one you use.
+Sotrics tools available → Connected mode (the shared Connected Mode guide). Otherwise Files mode
+(the shared report files protocol). Say which one you use.
 
 ## 1. Intake (ask first, do not guess)
 1. Marketplace and ASIN (child, or parent = best position of any child).
@@ -63,6 +63,6 @@ change (price cut, deal, new listing) → ad change on that keyword → reviews 
 6. Data gaps (days not checked, keywords without volume).
 
 ## Dashboard (final output)
-Build the result as a dashboard artifact in the Sotrics app look (`../../shared/dashboard-style.md`). KPI cards: page-1
+Build the result as a dashboard artifact in the Sotrics app look (the shared dashboard style guide). KPI cards: page-1
 keywords, top-10 keywords, average organic rank (with change), improved / declined. Sections: Rank heatmap by day (band
 colours), Dominance, Movers, Drops and causes, Actions, Data gaps.

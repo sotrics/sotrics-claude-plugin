@@ -1,17 +1,17 @@
 ---
 name: sotrics-keyword-research
-description: "Builds a relevancy-based Master Keyword List for a product (master list, outliers, residue, excluded), keyword roots, competitor keyword capture and the niche keyword criteria, from Sotrics live data or from downloaded keyword files. Use when the user says keyword research, master keyword list, MKL, keyword roots, reverse ASIN or is this niche big enough."
+description: "Builds a relevancy-based Master Keyword List for a product (master list, outliers, residue, excluded), keyword roots, competitor keyword capture and the niche keyword criteria, from Sotrics live data or from exported keyword files. Use when the user says keyword research, master keyword list, MKL, keyword roots, reverse ASIN or is this niche big enough."
 ---
 
 # Sotrics Keyword Research
 
-Sotrics tool: Product Pipeline → Keyword Analysis (`/product-pipeline/<id>?tab=keywords-mkl`, Roots `?tab=keywords-roots`).
+Sotrics tool: Product Pipeline → Keyword Analysis (MKL and Roots tabs).
 SOP: DataDive-parity MKL (verified 19 Oct 2026), keyword criteria (Sotrics rule of 21 Oct 2026), search volume resolver.
 Question it answers: which keywords really belong to this product, how big the niche is, and how strong the competitors are on them.
 
 ## 0. Pick the mode
-Sotrics tools available → Connected mode (`../../shared/connected-mode.md`). Otherwise Files mode
-(`../../shared/download-and-wait-protocol.md`). Say which one you use.
+Sotrics tools available → Connected mode (the shared Connected Mode guide). Otherwise Files mode
+(the shared report files protocol). Say which one you use.
 
 ## 1. Intake (ask first, do not guess)
 1. Marketplace and product. Connected: which research project (`get_product_pipeline`). Files: 5-10 competitor ASINs.
@@ -78,6 +78,6 @@ No ★ main keyword = the main-keyword rows fail with a note. Each row: pass / w
 Connected: offer `add_tracked_keywords` for the top relevant keywords only after a clear yes.
 
 ## Dashboard (final output)
-Build the result as a dashboard artifact in the Sotrics app look (`../../shared/dashboard-style.md`). KPI cards: relevant
+Build the result as a dashboard artifact in the Sotrics app look (the shared dashboard style guide). KPI cards: relevant
 keywords, total relevant volume, big / small keyword counts, market depth %, criteria passed. Sections: Criteria checklist,
 Master Keyword List, Outliers, Roots, Competitor capture, Data gaps.

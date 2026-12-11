@@ -10,7 +10,7 @@ Build every result as one self-contained HTML dashboard artifact that looks like
 - Left sidebar: navy `#0A1830`, text `#C3CEDF`, active item `#123A78` white text, group labels `#7F8DA6`. Brand mark "Sotrics" at the top. Items = the dashboard's sections.
 - Status colors (always paired with a text label, never colour alone): good `#0B7A3B` on `#E4F5EB`; warn `#9A5B07` on `#FFF1D6`; bad `#C0292B` on `#FCE9E9`.
 - Chart colors in order: `#2A78D6`, `#EB6834`, `#1BAF7A`, `#EDA100`, `#E87BA4`.
-- Dark mode: define the same tokens in `:root` and again under `@media (prefers-color-scheme: dark)`: background `#0A1120`, card `#111B30`, text `#E8EEF9`, border `#223253`, primary `#4B8DFF`, sidebar `#060D1D`, good `#4CD07F`, warn `#F5BE5A`, bad `#FF8383`.
+- Dark mode: define the same tokens in `:root` and again for the dark color scheme (prefers-color-scheme: dark): background `#0A1120`, card `#111B30`, text `#E8EEF9`, border `#223253`, primary `#4B8DFF`, sidebar `#060D1D`, good `#4CD07F`, warn `#F5BE5A`, bad `#FF8383`.
 
 ## Layout
 1. Sidebar (collapses to a top bar on phones) with one item per section.
@@ -21,7 +21,7 @@ Build every result as one self-contained HTML dashboard artifact that looks like
 Keep it readable at phone width with a 16px gutter and no sideways page scroll.
 
 ## Rules
-- Only numbers computed from the downloaded files. No invented values; show "n/a" with a data-gap note.
+- Only numbers computed from the exported files. No invented values; show "n/a" with a data-gap note.
 - Show the rule level ([S] standard, [P] provisional, [I] industry) next to thresholds.
 - Every table row action cites the rule ID or threshold used.
 - The user can print the page or save it as PDF.

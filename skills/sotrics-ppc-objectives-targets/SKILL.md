@@ -1,17 +1,17 @@
 ---
 name: sotrics-ppc-objectives-targets
-description: Classifies each PPC campaign's objective (Ranking, Market Share, Defensive, Conquesting, Conversion, Discovery), sets its ACoS target and ceiling from the approved Sotrics benchmark register with the CM2 margin guard, and diagnoses the gap, in Connected mode (Sotrics MCP) or Files mode (downloaded Ads bulk file). Use when the user says set campaign objectives, ACoS targets per campaign, PPC benchmarks, objectives and targets, why is this campaign off target or gap diagnosis.
+description: Classifies each PPC campaign's objective (Ranking, Market Share, Defensive, Conquesting, Conversion, Discovery), sets its ACoS target and ceiling from the approved Sotrics benchmark register with the CM2 margin guard, and diagnoses the gap, in Connected mode (Sotrics MCP) or Files mode (exported Ads bulk file). Use when the user says set campaign objectives, ACoS targets per campaign, PPC benchmarks, objectives and targets, why is this campaign off target or gap diagnosis.
 ---
 
 # Sotrics PPC Objectives & Targets
 
-Sotrics tool: PPC benchmarks (`/ppc-benchmarks`), PPC management → Objectives & targets, PPC overview → Performance against benchmarks.
+Sotrics tool: PPC benchmarks, PPC management → Objectives & targets, PPC overview → Performance against benchmarks.
 SOP: PPC benchmark register v1, approved 2026-10-16. Stage thresholds are **[P] provisional**.
 Question it answers: what is each campaign for, what ACoS may it run at, and what is the first thing broken.
 
 ## 0. Pick the mode
-Sotrics tools available → Connected mode (`../../shared/connected-mode.md`). Otherwise Files mode
-(`../../shared/download-and-wait-protocol.md`). If the Ads API is pending, campaign numbers come from the bulk file while
+Sotrics tools available → Connected mode (the shared Connected Mode guide). Otherwise Files mode
+(the shared report files protocol). If the Ads API is pending, campaign numbers come from the bulk file while
 CM2 %, sales, SQP and rank still come from Sotrics. Say which mode each part uses.
 
 ## 1. Intake (ask first, do not guess)
@@ -67,9 +67,9 @@ ACoS targets are ceilings, never spending goals. Target CPA = target ACoS × AOV
 ## 6. Output
 Objective table (campaign, suggested objective, basis, confidence, confirmed?), target / ceiling with the resolution trail,
 status per metric, $ gap, diagnosis step and action, data gaps. Connected: changing objectives or the register happens on
-`/ppc-benchmarks` (no MCP change tool for it); after the seller changes it, offer `record_action`.
+ (no MCP change tool for it); after the seller changes it, offer `record_action`.
 
 ## Dashboard (final output)
-Build the result as a dashboard artifact in the Sotrics app look (`../../shared/dashboard-style.md`). KPI cards: campaigns
+Build the result as a dashboard artifact in the Sotrics app look (the shared dashboard style guide). KPI cards: campaigns
 classified, unconfirmed suggestions, off target, total ACoS $ gap, WAS $ gap, margin unknown. Sections: Objective table,
 Register in use (with overrides), By objective roll-up, Diagnosis per campaign, Data gaps.

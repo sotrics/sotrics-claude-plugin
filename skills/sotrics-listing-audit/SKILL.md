@@ -1,19 +1,19 @@
 ---
 name: sotrics-listing-audit
-description: "Runs a Sotrics listing audit (indexing, keyword placement, CTR and CVR problems) from Sotrics live data (Connected mode) or from manually downloaded files (Files mode). Use when the user says listing audit, audit my listing, why is my listing not ranking."
+description: "Runs a Sotrics listing audit (indexing, keyword placement, CTR and CVR problems) from Sotrics live data (Connected mode) or from manually exported files (Files mode). Use when the user says listing audit, audit my listing, why is my listing not ranking."
 ---
 
 # Sotrics Listing Audit
 
-Sotrics tool: Listing optimization (`/listing-optimization`), Listing assistant (`/listing-assistant`).
+Sotrics tool: Listing optimization, Listing assistant.
 
 ## 0. Pick the mode
-Sotrics tools available → Connected mode (`../../shared/connected-mode.md`). Otherwise Files mode
-(`../../shared/download-and-wait-protocol.md`). Say which one you use. Modes can be mixed; label every figure with its source.
+Sotrics tools available → Connected mode (the shared Connected Mode guide). Otherwise Files mode
+(the shared report files protocol). Say which one you use. Modes can be mixed; label every figure with its source.
 
 | Need | Connected mode (tool) | Files mode (section 2) |
 |---|---|---|
-| Listing text and images | none: app `/listing-assistant` or copy from the product page | product page / extension copy |
+| Listing text and images | none: app  or copy from the product page | product page / extension copy |
 | Organic + sponsored rank of main keywords | `get_rank_tracker` | Rank Collector export or manual check |
 | Keyword volume and relevancy | `get_keyword_analysis` (research project) | keyword file from the user |
 | CTR / CVR funnel per keyword | `get_search_query_performance` | SQP report |
@@ -25,7 +25,7 @@ Sotrics tools available → Connected mode (`../../shared/connected-mode.md`). O
 Connected mode: read each response's `source`; `demo` or `unavailable` parts are never shown as the seller's numbers.
 Indexing evidence beyond rank: hand off to `sotrics-index-checker`. After the seller applies fixes, offer `record_action` (clear yes first).
 
-Files mode: before requesting any file, read `../../shared/download-and-wait-protocol.md` and follow it exactly (request all files, 5-minute check loop, validate before analysing). Ask the intake questions before doing anything else. Never invent data; log gaps.
+Files mode: before requesting any file, read the shared report files protocol and follow it exactly (request all files, 5-minute check loop, validate before analysing). Ask the intake questions before doing anything else. Never invent data; log gaps.
 
 
 
@@ -34,7 +34,7 @@ Goal: find why a listing is not found (indexing), not clicked (CTR) or not bough
 ## 1. Intake
 Marketplace, ASIN(s), main keywords (3-10) or permission to derive them, top 3-5 competitor ASINs.
 
-## 2. Files (follow ../../shared/download-and-wait-protocol.md)
+## 2. Files (follow the shared report files protocol)
 - Listing text and images (copy from the product page or extension)
 - Ads Search Term Report (60 days) and Bulk file
 - SQP report (Brand Analytics) for the ASIN
@@ -56,4 +56,4 @@ Marketplace, ASIN(s), main keywords (3-10) or permission to derive them, top 3-5
 - Data gaps.
 
 ## Dashboard (final output)
-Build the result as a dashboard artifact in the Sotrics app look (../../shared/dashboard-style.md). Contents: KPI cards: avg organic rank of main keywords, indexing verdict, CTR gap, CVR gap. Sections: Keyword placement map table, CTR problem list, CVR problem list, Image standards checklist, Rewrite proposals, Priority fixes, Data gaps.
+Build the result as a dashboard artifact in the Sotrics app look (the shared dashboard style guide). Contents: KPI cards: avg organic rank of main keywords, indexing verdict, CTR gap, CVR gap. Sections: Keyword placement map table, CTR problem list, CVR problem list, Image standards checklist, Rewrite proposals, Priority fixes, Data gaps.

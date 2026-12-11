@@ -1,17 +1,17 @@
 ---
 name: sotrics-promotions
-description: Plans Amazon deals, coupons and promotions per product (which type, when, discount, expected lift, Amazon fees) and compares the period with and without the promotion down to CM3, from live Sotrics data or downloaded reports. Use when the user says plan a deal, should I run a coupon, Lightning Deal, Prime Day deal, promotion P&L or is this promotion worth it.
+description: Plans Amazon deals, coupons and promotions per product (which type, when, discount, expected lift, Amazon fees) and compares the period with and without the promotion down to CM3, from live Sotrics data or exported reports. Use when the user says plan a deal, should I run a coupon, Lightning Deal, Prime Day deal, promotion P&L or is this promotion worth it.
 ---
 
 # Sotrics Promotions
 
-Sotrics tool: Promotions (`/promotions`: Promotion types, plan, Planned promotions, discounts Amazon posted).
+Sotrics tool: Promotions (: Promotion types, plan, Planned promotions, discounts Amazon posted).
 SOP: Sotrics promotion P&L (same CM definitions as Pricing strategy and Expenses).
 Question it answers: does this promotion make more money than not running it, and if not, what lift does it need?
 
 ## 0. Pick the mode
-Sotrics tools available → Connected mode (`../../shared/connected-mode.md`). Otherwise Files mode
-(`../../shared/download-and-wait-protocol.md`). Say which one you use. Nothing is created on Amazon.
+Sotrics tools available → Connected mode (the shared Connected Mode guide). Otherwise Files mode
+(the shared report files protocol). Say which one you use. Nothing is created on Amazon.
 
 ## 1. Intake (ask first, do not guess)
 1. Account, marketplace, product (one SKU per plan).
@@ -27,7 +27,7 @@ Sotrics tools available → Connected mode (`../../shared/connected-mode.md`). O
 | Baseline daily units (recent average) | `get_trends` (day, product) or `get_products` | Business Report by child ASIN (30 days) | Yes |
 | Past promotion discounts | `get_profit_and_loss` (Promo line, per product) | Date Range Report (promotion rebates) | Optional |
 | Stock to cover the lift | `get_inventory`, `get_restock_forecast` | Inventory report | Yes |
-| Saved plans | not in the MCP tools: `/promotions` page | — | Optional |
+| Saved plans | not in the MCP tools:  page | — | Optional |
 
 ## 3. Type defaults (Amazon fees as of 2 June 2025; confirm in Seller Central)
 | Type | Fee | Days | Discount | Redemption | Lift | Main rule |
@@ -64,6 +64,6 @@ Recommended promotion(s) with verdict, P&L table baseline vs promotion (total an
 calendar of planned dates, eligibility reminders. Offer `record_action` after the seller sets it up. Data gaps.
 
 ## Dashboard (final output)
-Build the result as a dashboard artifact in the Sotrics app look (`../../shared/dashboard-style.md`). KPI cards: verdict,
+Build the result as a dashboard artifact in the Sotrics app look (the shared dashboard style guide). KPI cards: verdict,
 CM3 change vs baseline, break-even lift vs expected lift, promotion fee, units needed, stock cover. Sections: P&L baseline
 vs promotion, type comparison table, promotion calendar, past promotion discounts, data gaps.

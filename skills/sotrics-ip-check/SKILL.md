@@ -5,16 +5,16 @@ description: Screens a product idea for US trademark and patent risk (brand name
 
 # Sotrics Trademark Check and Patent Check
 
-Sotrics tool: Product Pipeline → Trademark Check / Patent Check (`/product-pipeline/<id>?tab=trademark|patent`). SOP: Sotrics IP-check rules. Sources: USPTO trademark search (tmsearch.uspto.gov) and USPTO Patent Public
-Search (ppubs.uspto.gov), both free and public. Question it answers: could this name, keyword or product design get me into trouble?
+Sotrics tool: Product Pipeline → Trademark Check / Patent Check. SOP: Sotrics IP-check rules. Sources: USPTO trademark search and USPTO Patent Public
+Search, both free and public. Question it answers: could this name, keyword or product design get me into trouble?
 **Always say: "A screening aid, not legal advice. Confirm with a trademark or patent attorney before you file or launch."**
 
 ## 0. Pick the mode
-Sotrics tools available → Connected mode (`../../shared/connected-mode.md`). Otherwise Files mode
-(`../../shared/download-and-wait-protocol.md`). Say which one you use.
+Sotrics tools available → Connected mode (the shared Connected Mode guide). Otherwise Files mode
+(the shared report files protocol). Say which one you use.
 Connected mode: `get_product_pipeline` shows each project's trademark and patent risk badge and check date. There is **no MCP tool**
 to run a check or read every mark: the person runs it on the tab above (research.edit, 12 runs / min) and shares the result.
-Files mode: Claude searches tmsearch.uspto.gov and ppubs.uspto.gov in the user's browser (read only, one search at a time,
+Files mode: Claude searches the USPTO trademark search and USPTO Patent Public Search in the user's browser (read only, one search at a time,
 at most 5 tabs) or the user pastes the results. Google Patents may be opened by the user for reading; never call its API.
 
 ## 1. Intake (ask first, do not guess)
@@ -27,8 +27,8 @@ at most 5 tabs) or the user pastes the results. Google Patents may be opened by 
 | Need | Connected mode | Files mode | Required? |
 |---|---|---|---|
 | Risk badges per project | `get_product_pipeline` (`ipSummary`) | — | Optional |
-| Marks found, classes, owner, status, verdict per term | App tab `?tab=trademark` | tmsearch.uspto.gov: wordmark search per term, live marks, note classes + owner | Yes |
-| Patents (design / utility / application), dates, CPC | App tab `?tab=patent` | ppubs.uspto.gov: title search for the phrase | Yes |
+| Marks found, classes, owner, status, verdict per term | Sotrics app, Trademark Check tab | USPTO trademark search: wordmark search per term, live marks, note classes + owner | Yes |
+| Patents (design / utility / application), dates, CPC | Sotrics app, Patent Check tab | USPTO Patent Public Search: title search for the phrase | Yes |
 | Competitor brands in the niche | `get_research_project` (competitor brands) | Xray / pipeline export | For the everyday-word rule |
 | Saved trademark and patent checks of a project | `get_ip_checks` (projectId) | — | Optional |
 | Run a new check (USPTO, free, saved on the project) | `run_trademark_check` (terms, classes), `run_patent_check` (≤ 5 phrases) - changes Sotrics data: ask first | the manual searches above | Optional |
@@ -70,6 +70,6 @@ top matches with number, title, owner, estimated expiry, link. Overall risk = th
 Moving the project to `rejected` uses `set_research_status` only after a clear yes.
 
 ## Dashboard (final output)
-Build the result as a dashboard artifact in the Sotrics app look (`../../shared/dashboard-style.md`). KPI cards: trademark risk, patent
+Build the result as a dashboard artifact in the Sotrics app look (the shared dashboard style guide). KPI cards: trademark risk, patent
 risk, terms checked, live marks in your class, active utility patents, active design patents. Sections: term verdicts, marks table,
 patent table, keywords to keep out of the listing, disclaimer, data gaps.

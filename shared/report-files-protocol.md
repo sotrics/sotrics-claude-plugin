@@ -1,4 +1,4 @@
-# Sotrics Download and Wait Protocol (shared by all non-API workflows)
+# Sotrics Report Files Protocol (shared by all non-API workflows)
 
 Non-API users do not connect SP-API or the Ads API. Claude gets the Amazon reports **through the user's own signed-in browser (Claude in Chrome)**, waits for Amazon to build them, reads them, and builds the output. Amazon builds reports on request, so they are **not instant**.
 
@@ -21,7 +21,7 @@ Standard ranges unless the workflow says otherwise: last **4 complete weeks** (e
 Where each report lives (menu names can change; use the closest match):
 | File | Location |
 |---|---|
-| Ads bulk file | Ads console > Bulk operations (Sponsored Products), create and download a spreadsheet for the date range |
+| Ads bulk file | Ads console > Bulk operations (Sponsored Products), create and export a spreadsheet for the date range |
 | SP Search Term Report | Ads console > Measurement and reporting > Sponsored ads reports > Create report > Search term |
 | Placement report | Same place, report type Placement |
 | Business Report by child ASIN | Seller Central > Reports > Business Reports > Detail Page Sales and Traffic by Child Item |
@@ -33,20 +33,20 @@ Request all needed reports before waiting, slowest first (bulk file), so the wai
 Set a **5-minute timer**. Each time it fires:
 1. Reload the reports page.
 2. Check each requested report: Ready / Still processing / Failed.
-3. Download every Ready file. Name it `<type>_<marketplace>_<from>_<to>`.
+3. Save every Ready file. Name it `<type>_<marketplace>_<from>_<to>`.
 4. Tell the user: "Ready: X, Y. Waiting: Z. Next check in 5 minutes." Restart the timer for any file still waiting.
 5. If a report Failed, request it again with a narrower date range.
 Escalate: still processing after 45 minutes (bulk) or 30 minutes (others) means re-request once; after a second failure, tell the user to check the Ads console directly.
 Do not start analysis until every **required** file is in. Optional files can be skipped and logged as a data gap.
 
 ## Step 4: Get the files into the analysis
-Chrome saves downloads to the user's Downloads folder. Read them from the connected computer folder if one is linked. If the folder is not reachable, ask the user to attach the downloaded files to the chat. Work on copies; never edit the originals.
+Chrome saves exported files to the browser's default save folder. Read them from the connected computer folder if one is linked. If the folder is not reachable, ask the user to attach the exported files to the chat. Work on copies; never edit the originals.
 
 ## Step 5: Validate before analysing
 Date range and marketplace match; required tabs and columns exist; row count is not zero; currency is consistent. If any check fails, say what is wrong and re-request. Never analyse a partial or wrong file.
 
 ## Step 6: Build the dashboard
-Always finish by building the dashboard artifact in the Sotrics app look. Follow `references/dashboard-style.md` and the workflow's "Dashboard" section. The dashboard shows numbers computed from the files only, and carries a note: "Snapshot from files dated <range>, no live connection."
+Always finish by building the dashboard artifact in the Sotrics app look. Follow the shared dashboard style guide and the workflow's "Dashboard" section. The dashboard shows numbers computed from the files only, and carries a note: "Snapshot from files dated <range>, no live connection."
 
 ## If the browser is not available
-Give the user the exact report list above to download by hand, keep the same 5-minute reminder loop, and continue at Step 4.
+Give the user the exact report list above to export by hand, keep the same 5-minute reminder loop, and continue at Step 4.

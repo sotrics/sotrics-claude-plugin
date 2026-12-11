@@ -5,12 +5,12 @@ description: Runs the Sotrics product research checks on a niche (market summary
 
 # Sotrics Product Research
 
-Sotrics tool: Product Pipeline → Market Analysis, Competitor Analysis, Segmentation, Niche CVR (`/product-pipeline/<id>?tab=market`). SOP: Sotrics market criteria and market analysis.
+Sotrics tool: Product Pipeline → Market Analysis, Competitor Analysis, Segmentation, Niche CVR. SOP: Sotrics market criteria and market analysis.
 Question it answers: is there enough demand, and room for a new seller, in this niche?
 
 ## 0. Pick the mode
-Sotrics tools available → Connected mode (`../../shared/connected-mode.md`). Otherwise Files mode
-(`../../shared/download-and-wait-protocol.md`). Say which one you use.
+Sotrics tools available → Connected mode (the shared Connected Mode guide). Otherwise Files mode
+(the shared report files protocol). Say which one you use.
 
 ## 1. Intake (ask first, do not guess)
 1. Marketplace and the niche / main search term (or the pipeline project name).
@@ -22,14 +22,14 @@ Sotrics tools available → Connected mode (`../../shared/connected-mode.md`). O
 | Need | Connected mode (tool) | Files mode (report) | Required? |
 |---|---|---|---|
 | Project list, status, IP badges | `get_product_pipeline` (`q` = search text) | — | Connected only |
-| Competitors (price, sales, revenue, BSR, reviews, rating, fees), economics, conversion columns | `get_research_project` (`projectId`) | Product Opportunity Explorer niche download (Seller Central → Growth → Product Opportunity Explorer), or a Helium 10 Xray / Jungle Scout export | Yes |
+| Competitors (price, sales, revenue, BSR, reviews, rating, fees), economics, conversion columns | `get_research_project` (`projectId`) | Product Opportunity Explorer niche export (Seller Central → Growth → Product Opportunity Explorer), or a Helium 10 Xray / Jungle Scout export | Yes |
 | Price / BSR / reviews over time | `get_competitor_history` (`projectId`, `asin`) | Keepa CSV per ASIN (optional) | Optional |
 | Keyword side of Low ticket | `get_keyword_analysis` (`projectId`) | Cerebro / Magnet export | Low ticket only |
 | Criteria verdict (pass / fail / incomplete, qualifying competitors, manual checks) | `get_project_criteria` (`projectId`, preset, tolerance) | the tier tables below | Yes |
 | Traffic Score per competitor (organic vs sponsored impressions) | `get_traffic_score` (`projectId`) | not available without Sotrics | Optional |
 | Automated research runs | see `sotrics-research-agent` | — | Optional |
 Market Analysis summary, signals and the criteria verdict have **no MCP tool**: in Connected mode read the competitors from
-`get_research_project` and apply section 3, or open the app page `/product-pipeline/<id>?tab=market` (Market Analysis) for Sotrics' own figures.
+`get_research_project` and apply section 3, or open the Market Analysis page in the Sotrics app for Sotrics' own figures.
 Sales from a BSR need Sotrics' model: in Files mode use the export's own sales figure and label its source; never estimate one.
 Every economics value carries its provenance (user / estimated / calculated / observed): keep the label in the output.
 
@@ -78,6 +78,6 @@ Offer next steps: `sotrics-review-intelligence`, `sotrics-ip-check`, `sotrics-of
 (e.g. `market_validated`, `rejected`) uses `set_research_status` only after the user's clear yes.
 
 ## Dashboard (final output)
-Build the result as a dashboard artifact in the Sotrics app look (`../../shared/dashboard-style.md`). KPI cards: niche revenue / month,
+Build the result as a dashboard artifact in the Sotrics app look (the shared dashboard style guide). KPI cards: niche revenue / month,
 average price, average reviews, top-3 share, HHI, criteria result. Sections: criteria tiers, opportunity signals, price segments,
 competitor table with profitability views, niche conversion, go / no-go with reasons, data gaps.

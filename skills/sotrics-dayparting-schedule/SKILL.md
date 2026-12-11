@@ -11,8 +11,8 @@ Question it answers: what bid level should each campaign group run at, hour by h
 
 ## 0. Pick the mode
 Input is the hour classes from `sotrics-dayparting-analysis` (run it first if there is none from the last 14 days).
-Connected mode (`../../shared/connected-mode.md`) adds current bids, budgets and objectives (`get_ppc_campaigns`,
-`get_ppc_benchmarks`); otherwise read them from the Ads bulk file (`../../shared/download-and-wait-protocol.md`).
+Connected mode (the shared Connected Mode guide) adds current bids, budgets and objectives (`get_ppc_campaigns`,
+`get_ppc_benchmarks`); otherwise read them from the Ads bulk file (the shared report files protocol).
 
 ## 1. Intake (ask first, do not guess)
 1. Campaign groups to schedule and their objective + target ACoS. Brand Defensive campaigns are excluded by default.
@@ -58,6 +58,6 @@ Target-based check per prime / weak block: hour bid ≈ revenue per click in tha
 4. Clear note: "Claude did not change anything on Amazon."
 
 ## Dashboard (final output)
-Build the result as a dashboard artifact in the Sotrics app look (`../../shared/dashboard-style.md`). KPI cards: campaigns
+Build the result as a dashboard artifact in the Sotrics app look (the shared dashboard style guide). KPI cards: campaigns
 scheduled, weekly spend moved out of weak hours, expected spend change, review date. Sections: Multiplier heat map per group,
-Bid table, Guardrails applied, CSV download, Apply checklist, [P] limits used, Data gaps.
+Bid table, Guardrails applied, CSV export, Apply checklist, [P] limits used, Data gaps.

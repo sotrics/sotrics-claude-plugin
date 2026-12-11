@@ -5,15 +5,15 @@ description: Runs the Sotrics supplier sourcing tracker (SRC-01) for one product
 
 # Sotrics Supplier Sourcing
 
-Sotrics tool: Supplier tracker (`/supply-chain/supplier-tracker`). SOP: Library SRC-01 (Sotrics "SotricsOS Sourcing Suppliers
+Sotrics tool: Supplier tracker. SOP: Library SRC-01 (Sotrics "SotricsOS Sourcing Suppliers
 Tracker" sheet). Question it answers: which suppliers are worth a sample, and what to ask each one next.
 
 ## 0. Pick the mode
-Sotrics tools available → Connected mode (`../../shared/connected-mode.md`). Otherwise Files mode
-(`../../shared/download-and-wait-protocol.md`). Say which one you use.
+Sotrics tools available → Connected mode (the shared Connected Mode guide). Otherwise Files mode
+(the shared report files protocol). Say which one you use.
 There is **no MCP tool for the tracker's quotes**: quotes come from the seller (pasted sheet rows, Alibaba chats, a CSV) in
 both modes. Connected mode adds the selling price and Amazon fees from Sotrics. Saving quotes, statuses and "Add to
-Suppliers" happen on the app page `/supply-chain/supplier-tracker`.
+Suppliers" happen on the Supplier tracker page in the Sotrics app.
 
 ## 1. Intake (ask first, do not guess)
 1. Product, marketplace, target selling price. Linked Product Pipeline project, if any.
@@ -67,6 +67,6 @@ shortlist, one follow-up message per incomplete quote (polite, lists only the mi
 paste into the tracker page.
 
 ## Dashboard (final output)
-Build the result as a dashboard artifact in the Sotrics app look (`../../shared/dashboard-style.md`). KPI cards: quotes
+Build the result as a dashboard artifact in the Sotrics app look (the shared dashboard style guide). KPI cards: quotes
 collected, complete quotes, best landed cost, best ROI, stage. Sections: Quote comparison table, Score breakdown per
 supplier, Shortlist (top 3), Flags and missing details, Follow-up messages, Assumptions (price, fees, clearance, tariff), Data gaps.

@@ -1,19 +1,19 @@
 ---
 name: sotrics-campaign-builder
-description: Builds new Sponsored Products campaigns from keyword batches with the Sotrics templates A-F, the Sotrics naming convention, cross-negatives, duplicate checks and a bulksheet of Create rows, in Connected mode (Sotrics MCP) or Files mode (keyword list + downloaded bulk file). Use when the user says build campaigns, campaign builder, launch campaigns, create a bulk sheet, new PPC campaigns or deploy keyword batches.
+description: Builds new Sponsored Products campaigns from keyword batches with the Sotrics templates A-F, the Sotrics naming convention, cross-negatives, duplicate checks and a bulksheet of Create rows, in Connected mode (Sotrics MCP) or Files mode (keyword list + exported bulk file). Use when the user says build campaigns, campaign builder, launch campaigns, create a bulk sheet, new PPC campaigns or deploy keyword batches.
 ---
 
 # Sotrics Campaign Builder
 
-Sotrics tool: Campaign builder (`/campaign-builder`, opened from Product Pipeline → Launch Preparation → Batches).
+Sotrics tool: Campaign builder (opened from Product Pipeline → Launch Preparation → Batches).
 SOP: Launch Preparation and bulk Campaign builder, PPC benchmark register v1.
 Question it answers: which campaigns to create for this product, named and set up the Sotrics way, ready to upload.
 
 ## 0. Pick the mode
-Sotrics tools available → Connected mode (`../../shared/connected-mode.md`). Otherwise Files mode
-(`../../shared/download-and-wait-protocol.md`). There is no MCP tool for a builder plan: in Connected mode read the inputs
-with the tools below and build the plan here, or open `/campaign-builder?project=<id>&batch=<id>` in the app.
-If the Ads API is pending, existing campaigns come from the downloaded bulk file. Say which mode each part uses.
+Sotrics tools available → Connected mode (the shared Connected Mode guide). Otherwise Files mode
+(the shared report files protocol). There is no MCP tool for a builder plan: in Connected mode read the inputs
+with the tools below and build the plan here, or open the Campaign builder in the Sotrics app.
+If the Ads API is pending, existing campaigns come from the exported bulk file. Say which mode each part uses.
 
 ## 1. Intake (ask first, do not guess)
 1. Product: ASIN, SKU, marketplace, price, CVR (unknown = leave max CPC open). Product approved in the pipeline?
@@ -65,6 +65,6 @@ Start = today + the batch's start weeks. Flag keywords whose stems overlap a key
 4. A campaign counts as created only when Amazon returns its ID. After upload, offer `record_action` (after a yes).
 
 ## Dashboard (final output)
-Build the result as a dashboard artifact in the Sotrics app look (`../../shared/dashboard-style.md`). KPI cards: campaigns,
+Build the result as a dashboard artifact in the Sotrics app look (the shared dashboard style guide). KPI cards: campaigns,
 keywords, ASIN targets, total daily budget, errors, warnings. Sections: By objective, Campaign table, Duplicates and blocked
-keywords, Cross-negatives, Bulksheet download, Data gaps.
+keywords, Cross-negatives, Bulksheet export, Data gaps.

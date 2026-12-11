@@ -1,16 +1,16 @@
 ---
 name: sotrics-pricing-strategy
-description: Reviews pricing per SKU (what each price, fee and deal leaves per unit, break-even price, target TACoS, Buy Box, price position vs tracked competitors) and plans a safe price test, from live Sotrics data or downloaded reports. Use when the user says pricing strategy, should I change my price, break-even price, price test, Buy Box price or price vs competitors.
+description: Reviews pricing per SKU (what each price, fee and deal leaves per unit, break-even price, target TACoS, Buy Box, price position vs tracked competitors) and plans a safe price test, from live Sotrics data or exported reports. Use when the user says pricing strategy, should I change my price, break-even price, price test, Buy Box price or price vs competitors.
 ---
 
 # Sotrics Pricing Strategy
 
-Sotrics tool: Pricing strategy (`/pricing`, Table / Sheet view + Price what-if). SOP: Sotrics "Pricing Strategy" sheet tab.
+Sotrics tool: Pricing strategy (Table / Sheet view + Price what-if). SOP: Sotrics "Pricing Strategy" sheet tab.
 Question it answers: what does each SKU earn per unit at this price, and is there room to move the price?
 
 ## 0. Pick the mode
-Sotrics tools available → Connected mode (`../../shared/connected-mode.md`). Otherwise Files mode
-(`../../shared/download-and-wait-protocol.md`). Say which one you use.
+Sotrics tools available → Connected mode (the shared Connected Mode guide). Otherwise Files mode
+(the shared report files protocol). Say which one you use.
 
 ## 1. Intake (ask first, do not guess)
 1. Account, marketplace, SKUs (all, a parent, or one SKU).
@@ -25,7 +25,7 @@ Sotrics tools available → Connected mode (`../../shared/connected-mode.md`). O
 | Competitor prices and changes | `get_competitors`, `get_competitor_changes` | user's competitor list / product pages | For price position |
 | Units and conversion at the old price | `get_trends` (week), `get_products` | Business Report by child ASIN (60-90 days) | For tests |
 | Past price changes | `get_action_log` | user | Optional |
-| Finished margin table, ±20% what-if ladder | page `/pricing` (no MCP tool returns the finished table) | computed below | — |
+| Finished margin table, ±20% what-if ladder | page  (no MCP tool returns the finished table) | computed below | — |
 
 ## 3. Per-unit rules (the sheet's definitions)
 | Line | Rule |
@@ -60,6 +60,6 @@ A value whose input is missing is "unavailable", never 0. Storage with no source
 4. Price changes are made by the seller in Seller Central; after a yes, offer `record_action` to log each one. Data gaps.
 
 ## Dashboard (final output)
-Build the result as a dashboard artifact in the Sotrics app look (`../../shared/dashboard-style.md`). KPI cards: SKUs below
+Build the result as a dashboard artifact in the Sotrics app look (the shared dashboard style guide). KPI cards: SKUs below
 10% net margin, SKUs losing money, average CM3 %, Buy Box not ours, SKUs above target TACoS. Sections: per-SKU pricing
 table grouped by parent, price position vs competitors, what-if ladder chart, test plan, data gaps.

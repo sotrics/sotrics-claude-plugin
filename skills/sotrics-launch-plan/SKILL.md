@@ -5,14 +5,13 @@ description: "Plans a product launch: normalizes the keyword list into groups, s
 
 # Sotrics Launch Plan
 
-Sotrics tool: Product Pipeline → Keyword Normalization + Batches (`/product-pipeline/<id>?tab=keywords-normalize`,
-`?tab=keywords-batches`), Launch Preparation tab, Cash Flow Management, Campaign builder (`/campaign-builder`).
+Sotrics tool: Product Pipeline → Keyword Normalization + Batches, Launch Preparation tab, Cash Flow Management, Campaign builder.
 SOP: launch normalization (LST-02-R14, any-order rule), SV tags (PPC benchmarks register v1), batches.
 Question it answers: which keywords to attack first, with which campaigns, and what the launch costs in ads.
 
 ## 0. Pick the mode
-Sotrics tools available → Connected mode (`../../shared/connected-mode.md`). Otherwise Files mode
-(`../../shared/download-and-wait-protocol.md`). Say which one you use.
+Sotrics tools available → Connected mode (the shared Connected Mode guide). Otherwise Files mode
+(the shared report files protocol). Say which one you use.
 No MCP tool returns the batch plan: read finished batches on the Batches tab; the plan below is rebuilt from the rules.
 
 ## 1. Intake (ask first, do not guess)
@@ -73,10 +72,10 @@ batch budgets only; the cash-flow simulation and break-even need Sotrics.
 1. Normalized groups (primary, members, summed volume, relevance, SV tag, suggested objective).
 2. Batch plan: order, root, objective, start date, campaigns (name, keywords, match, daily budget), overlap flags.
 3. Launch budget: daily total per batch window and launch PPC total.
-4. Campaign rows for an Amazon bulksheet (Create rows) or the Campaign builder link `/campaign-builder?project=<id>&batch=<id>`. Nothing is sent to Amazon.
+4. Campaign rows for an Amazon bulksheet (Create rows) or the Campaign builder in the Sotrics app. Nothing is sent to Amazon.
 5. Open questions (VHSV Ranking vs Market Share, unconfirmed relevance) and data gaps.
 
 ## Dashboard (final output)
-Build the result as a dashboard artifact in the Sotrics app look (`../../shared/dashboard-style.md`). KPI cards: keyword
+Build the result as a dashboard artifact in the Sotrics app look (the shared dashboard style guide). KPI cards: keyword
 groups, launch keywords, batches, campaigns, daily budget at peak, launch PPC total. Sections: Batch timeline, Campaign
 table, Normalized groups, Overlap flags, Budget, Open questions, Data gaps.

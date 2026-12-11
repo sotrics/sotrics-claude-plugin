@@ -1,17 +1,17 @@
 ---
 name: sotrics-ebay-store-health
-description: Checks the health of an eBay store - traffic and conversion per listing, seller standards level, open returns and cases, feedback, promotions and Promoted Listings campaigns - and lists what to fix first, from live Sotrics data or Seller Hub downloads. Use when the user says eBay store health, eBay traffic, seller level, top rated, eBay feedback, open cases or eBay listings with no sales.
+description: Checks the health of an eBay store - traffic and conversion per listing, seller standards level, open returns and cases, feedback, promotions and Promoted Listings campaigns - and lists what to fix first, from live Sotrics data or Seller Hub exports. Use when the user says eBay store health, eBay traffic, seller level, top rated, eBay feedback, open cases or eBay listings with no sales.
 ---
 
 # Sotrics eBay Store Health
 
-Sotrics tool: eBay → Traffic, Returns & cases, Feedback, Advertising (`/channels/ebay/traffic`, `/returns`, `/feedback`, `/ads`).
+Sotrics tool: eBay → Traffic, Returns & cases, Feedback, Advertising.
 SOP: eBay's own seller standards and the Traffic report; nothing re-rated by Sotrics.
 Question it answers: is the store at risk with eBay, which listings get seen but do not sell, and what needs an answer today?
 
 ## 0. Pick the mode
-Sotrics tools available → Connected mode (`../../shared/connected-mode.md`). Otherwise Files mode
-(`../../shared/download-and-wait-protocol.md`: Seller Hub → Performance → Traffic, Seller level, Service metrics). Say which one you use.
+Sotrics tools available → Connected mode (the shared Connected Mode guide). Otherwise Files mode
+(the shared report files protocol: Seller Hub → Performance → Traffic, Seller level, Service metrics). Say which one you use.
 
 ## 1. Intake (ask first, do not guess)
 1. Seller account and eBay connection.
@@ -21,7 +21,7 @@ Sotrics tools available → Connected mode (`../../shared/connected-mode.md`). O
 ## 2. Data
 | Need | Connected mode (tool) | Files mode | Required? |
 |---|---|---|---|
-| Daily impressions, page views, CTR, conversion | `get_ebay_traffic` (days, marketplace) | Seller Hub → Performance → Traffic (download) | Yes |
+| Daily impressions, page views, CTR, conversion | `get_ebay_traffic` (days, marketplace) | Seller Hub → Performance → Traffic (export) | Yes |
 | Per-listing traffic and flags | `get_ebay_listing_traffic` (days, top, minViews) | Listing traffic report | Yes |
 | Seller level and metrics, service metrics | `get_ebay_seller_standards` (evaluation, marketplace) | Seller Hub → Performance → Seller level | Yes |
 | Open returns, cancellations, INR, cases (counts) | `get_ebay_open_cases` | Seller Hub → Orders → Returns / Requests & disputes | Yes |
@@ -50,6 +50,6 @@ Rates are eBay's own numbers; Sotrics works out no percent of its own. Feedback 
    Price / stock changes go through eBay → Products (pencil, approved by a person). Profit → `sotrics-ebay-pnl-review`.
 
 ## Dashboard (final output)
-Build the result as a dashboard artifact in the Sotrics app look (`../../shared/dashboard-style.md`). KPI cards: seller level,
+Build the result as a dashboard artifact in the Sotrics app look (the shared dashboard style guide). KPI cards: seller level,
 impressions, page views, CTR, conversion, open cases (overdue), feedback %. Sections: daily traffic chart, listings to fix,
 standards table with ranges, promotions and campaigns, data gaps (scope missing, not given cells).

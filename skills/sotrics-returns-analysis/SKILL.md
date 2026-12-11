@@ -1,16 +1,16 @@
 ---
 name: sotrics-returns-analysis
-description: Analyses returns and refunds per product (return rate, refund amount, refunds as % of sales, reasons, comment themes, cost per unit, trend) and turns the top reasons into fixes, from live Sotrics data or downloaded Seller Central reports. Use when the user says returns analysis, why are my returns high, return rate, refund report, return reasons or reduce returns.
+description: Analyses returns and refunds per product (return rate, refund amount, refunds as % of sales, reasons, comment themes, cost per unit, trend) and turns the top reasons into fixes, from live Sotrics data or exported Seller Central reports. Use when the user says returns analysis, why are my returns high, return rate, refund report, return reasons or reduce returns.
 ---
 
 # Sotrics Returns Analysis
 
-Sotrics tool: Returns and refunds (`/returns`). SOP: Sotrics returns page + built-in alert `default:return_rate`; retention rules in Sotrics.
+Sotrics tool: Returns and refunds. SOP: Sotrics returns page + built-in alert `default:return_rate`; retention rules in Sotrics.
 Question it answers: what is coming back, why, what does it cost, and what do we fix first?
 
 ## 0. Pick the mode
-Sotrics tools available → Connected mode (`../../shared/connected-mode.md`). Otherwise Files mode
-(`../../shared/download-and-wait-protocol.md`). Say which one you use.
+Sotrics tools available → Connected mode (the shared Connected Mode guide). Otherwise Files mode
+(the shared report files protocol). Say which one you use.
 
 ## 1. Intake (ask first, do not guess)
 1. Account, marketplace, products (all or a list).
@@ -61,6 +61,6 @@ so older detail is gone by design.
    resolve with a note); the rule limit itself is changed in the app (Alerts → rules). Log fixes with `record_action`. Data gaps.
 
 ## Dashboard (final output)
-Build the result as a dashboard artifact in the Sotrics app look (`../../shared/dashboard-style.md`). KPI cards: refund
+Build the result as a dashboard artifact in the Sotrics app look (the shared dashboard style guide). KPI cards: refund
 units, refund amount, return rate, refunds % of sales (each vs previous period), products above 8%. Sections: weekly
 return-rate chart, product table, reasons with themes, fix list, reimbursements received, data gaps.

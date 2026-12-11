@@ -1,22 +1,22 @@
 ---
 name: sotrics-cash-flow
-description: Builds the Sotrics cash-flow view - Amazon payouts in, purchase-order deposits and balances, ad budget and other costs out, running bank balance and the lowest point - from Sotrics live data or downloaded settlement reports and the seller's PO list. Use when the user says cash flow, will I run out of cash, cash forecast, payout timing, can I afford this order or PO payments.
+description: Builds the Sotrics cash-flow view - Amazon payouts in, purchase-order deposits and balances, ad budget and other costs out, running bank balance and the lowest point - from Sotrics live data or exported settlement reports and the seller's PO list. Use when the user says cash flow, will I run out of cash, cash forecast, payout timing, can I afford this order or PO payments.
 ---
 
 # Sotrics Cash Flow
 
-Sotrics tool: Cash flow (`/supply-chain/cash-flow`). SOP: Sotrics SOP pending; rules from Sotrics
+Sotrics tool: Cash flow. SOP: Sotrics SOP pending; rules from Sotrics
 and the purchase-order rules.
 Question it answers: how much cash will be in the bank each week or month, and when is it lowest.
 
 ## 0. Pick the mode
-Sotrics tools available → Connected mode (`../../shared/connected-mode.md`). Otherwise Files mode
-(`../../shared/download-and-wait-protocol.md`). Say which one you use.
+Sotrics tools available → Connected mode (the shared Connected Mode guide). Otherwise Files mode
+(the shared report files protocol). Say which one you use.
 
 ## 1. Intake (ask first, do not guess)
 1. Cash in the bank today (the opening balance). Without it there is no running balance, only net flows; say so.
 2. Grain: weekly (12 weeks ahead, 8 back) or monthly (6 months ahead, 2 back). For 12 months per product, use the
-   Sales forecast plan (`sotrics-sales-forecast`, app page `/supply-chain/sales-forecast`).
+   Sales forecast plan (`sotrics-sales-forecast`, Sotrics app page).
 3. Ad budget per month (needed while the Ads API is pending) and whether Amazon bills ads to a card or the seller balance.
 4. Other planned items: loans, owner capital, tax, payroll, software, other; one-off or weekly / monthly.
 5. Purchase orders not yet in Sotrics: supplier, total, deposit %, order date, ready / ship date.
@@ -61,7 +61,7 @@ Period table (CSV/Excel), lowest point, gap causes, options with their new lowes
 ad budget source).
 
 ## Dashboard (final output)
-Build the result as a dashboard artifact in the Sotrics app look (`../../shared/dashboard-style.md`). KPI cards: cash today,
+Build the result as a dashboard artifact in the Sotrics app look (the shared dashboard style guide). KPI cards: cash today,
 lowest balance and when, Amazon payouts next 30 days, PO payments due next 30 days, ad budget per month. Sections:
 Balance line chart (actual vs projected), Period table, PO payment schedule (deposit / balance, paid / due), Manual items,
 Options to close a gap, Assumptions, Data gaps.

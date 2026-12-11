@@ -5,12 +5,12 @@ description: Decodes how a competitor family gets its sales (traffic per variati
 
 # Sotrics Competitor Strategy Decoder
 
-Sotrics tool: Competitor strategy decoder (`/strategy-decoder`, Brand management). SOP: Sotrics strategy rules (keyword roles). Question it answers: how does this competitor get its sales, and what can we copy or attack?
+Sotrics tool: Competitor strategy decoder (Brand management). SOP: Sotrics strategy rules (keyword roles). Question it answers: how does this competitor get its sales, and what can we copy or attack?
 
 ## 0. Pick the mode
-Sotrics tools available → Connected mode (`../../shared/connected-mode.md`). Otherwise Files mode
-(`../../shared/download-and-wait-protocol.md`). Say which one you use.
-There is **no MCP tool** for the decoder. Connected mode = the person opens `/strategy-decoder` in Sotrics (Load needs research.edit,
+Sotrics tools available → Connected mode (the shared Connected Mode guide). Otherwise Files mode
+(the shared report files protocol). Say which one you use.
+There is **no MCP tool** for the decoder. Connected mode = the person opens  in Sotrics (Load needs research.edit,
 6 loads per 10 min, not on demo accounts; US only for keyword ranks) and shares the result, plus the MCP reads below.
 
 ## 1. Intake (ask first, do not guess)
@@ -21,7 +21,7 @@ There is **no MCP tool** for the decoder. Connected mode = the person opens `/st
 ## 2. Data
 | Need | Connected mode | Files mode (report) | Required? |
 |---|---|---|---|
-| Traffic per variation, est. units, loss-leader, ad aggression, keyword map, promo playbook | App page `/strategy-decoder` (finished figures) | — traffic and units **need Sotrics** | Connected |
+| Traffic per variation, est. units, loss-leader, ad aggression, keyword map, promo playbook | App page  (finished figures) | — traffic and units **need Sotrics** | Connected |
 | Competitor price / BSR / reviews history | `get_competitor_history` (when the ASIN is in a pipeline project), `get_competitors` | Keepa product CSV per ASIN (price, BSR, Lightning deals, coupons, 12 months) | Yes |
 | Keyword ranks, organic and sponsored | `get_keyword_analysis` (`projectId`), `get_rank_tracker` | Helium 10 Cerebro export for the seed ASINs | Yes |
 | Our numbers | `get_products`, `get_search_query_performance` | Business Report by child ASIN | Optional |
@@ -64,6 +64,6 @@ data gaps. The AI explanation in the app uses the organization's own AI key and 
 Rank tracker uses `add_tracked_keywords` only after a clear yes.
 
 ## Dashboard (final output)
-Build the result as a dashboard artifact in the Sotrics app look (`../../shared/dashboard-style.md`). KPI cards: family revenue
+Build the result as a dashboard artifact in the Sotrics app look (the shared dashboard style guide). KPI cards: family revenue
 (Sotrics only), sponsored share of impressions, ad aggression level, keywords by role, promotions in 12 months, loss-leader verdict.
 Sections: variations, keyword map, promotion timeline with BSR, findings, attack list, data gaps.

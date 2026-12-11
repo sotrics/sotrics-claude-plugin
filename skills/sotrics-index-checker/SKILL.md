@@ -5,15 +5,15 @@ description: "Checks whether an ASIN is indexed (discoverable) on Amazon for eac
 
 # Sotrics Keyword Index Checker
 
-Sotrics tool: Keyword Index Checker (`/index-checker`, Brand management). SOP: Index Checker verdict rules.
+Sotrics tool: Keyword Index Checker (Brand management). SOP: Index Checker verdict rules.
 Question it answers: can shoppers find this ASIN when they search this exact keyword? Indexing, not rank: a product can be
 indexed and sit on page 9.
 
 ## 0. Pick the mode
-Sotrics tools available → Connected mode (`../../shared/connected-mode.md`). Otherwise Files mode
-(`../../shared/download-and-wait-protocol.md`). Say which one you use.
+Sotrics tools available → Connected mode (the shared Connected Mode guide). Otherwise Files mode
+(the shared report files protocol). Say which one you use.
 There is no MCP tool for Index Checker runs: Connected mode reads the free evidence below; the paid ASIN-scoped search
-and monitoring run in the app (`/index-checker`). Ask the user to run it there or do the manual search (Files mode).
+and monitoring run in the app. Ask the user to run it there or do the manual search (Files mode).
 
 ## 1. Intake (ask first, do not guess)
 1. Marketplace, ASIN (child; note if it has variations).
@@ -26,7 +26,7 @@ and monitoring run in the app (`/index-checker`). Ask the user to run it there o
 | SQP impressions for the exact query | `get_search_query_performance` | SQP (Brand Analytics), last 3 weeks | No |
 | Product on a stored search page | `get_rank_tracker` | Rank Collector / rank tool export, last 7 days | No |
 | Organic rank in keyword data | `get_keyword_analysis` (project) | Reverse-ASIN export (Cerebro / DataDive), last 30 days | No |
-| ASIN-scoped search | app `/index-checker` result | Manual search in the user's browser (below) | For a "Not indexed" verdict |
+| ASIN-scoped search | app  result | Manual search in the user's browser (below) | For a "Not indexed" verdict |
 | Listing status | `get_products` | Seller Central → Manage inventory | Yes |
 
 ## 3. Verdict rules
@@ -62,6 +62,6 @@ Table: keyword, status, reason, evidence source and date, fix. Summary: indexed 
 Data gaps: keywords with no fresh evidence.
 
 ## Dashboard (final output)
-Build the result as a dashboard artifact in the Sotrics app look (`../../shared/dashboard-style.md`). KPI cards: keywords
+Build the result as a dashboard artifact in the Sotrics app look (the shared dashboard style guide). KPI cards: keywords
 checked, indexed, not indexed, unknown, lost. Sections: Keyword status table with evidence, Fix list, Unknown reasons,
 Data gaps.

@@ -1,19 +1,19 @@
 ---
 name: sotrics-reimbursements
-description: Finds money Amazon owes back for FBA (units lost or damaged in a fulfillment center, refunds where the item never came back, removal orders with missing units), checks the claim windows and writes fact-only case texts, from the Sotrics Recovery Center or downloaded Seller Central reports. Use when the user says reimbursements, FBA reimbursement audit, lost inventory, damaged inventory, refunded not returned or money Amazon owes me.
+description: Finds money Amazon owes back for FBA (units lost or damaged in a fulfillment center, refunds where the item never came back, removal orders with missing units), checks the claim windows and writes fact-only case texts, from the Sotrics Recovery Center or exported Seller Central reports. Use when the user says reimbursements, FBA reimbursement audit, lost inventory, damaged inventory, refunded not returned or money Amazon owes me.
 ---
 
 # Sotrics Reimbursements
 
-Sotrics tool: Recovery Center (`/recovery`, sections `/recovery/returns`, `/inventory`, `/removals`, `/cases`).
+Sotrics tool: Recovery Center (sections Returns, Inventory, Removals, Cases).
 SOP: Sotrics smart-alert and Autopilot rules; claim windows versioned in Sotrics (`US-2025-10-15`).
 Question it answers: which units has Amazon not paid for yet, by when must we file, and what do we write?
 Words: always "reimbursements" (money back from Amazon), never "reinvestment".
 
 ## 0. Pick the mode
-No MCP tool returns claim candidates. Connected mode = open `/recovery` in the app (it runs the checks every 6 hours and
-"Check now"), plus `get_expenses` / `get_returns` for reimbursements already paid (`../../shared/connected-mode.md`).
-Otherwise, or to audit by hand, Files mode (`../../shared/download-and-wait-protocol.md`). Say which one you use.
+No MCP tool returns claim candidates. Connected mode = open the Recovery Center in the Sotrics app (it runs the checks every 6 hours and
+"Check now"), plus `get_expenses` / `get_returns` for reimbursements already paid (the shared Connected Mode guide).
+Otherwise, or to audit by hand, Files mode (the shared report files protocol). Say which one you use.
 
 ## 1. Intake (ask first, do not guess)
 1. Marketplace (windows are verified for **US only**; elsewhere every item is "Needs review" with no deadline).
@@ -24,12 +24,12 @@ Otherwise, or to audit by hand, Files mode (`../../shared/download-and-wait-prot
 ## 2. Data
 | Need | Connected mode | Files mode (Seller Central report, range) | Required? |
 |---|---|---|---|
-| Claim candidates, statuses, case texts | page `/recovery` | built from the files below | Yes |
+| Claim candidates, statuses, case texts | Recovery Center page | built from the files below | Yes |
 | Reimbursements already paid | `get_expenses`, `get_returns` (reimbursements block) | Reports → Fulfillment → Reimbursements | Yes |
-| Lost (reason M), found (F), damaged (E) adjustments | page `/recovery/inventory` | Inventory Ledger, Detailed view | Yes |
-| Refunds per order | page `/recovery/returns` | Payments → Date Range Report (transaction view) | Yes |
+| Lost (reason M), found (F), damaged (E) adjustments | Recovery Center, Inventory section | Inventory Ledger, Detailed view | Yes |
+| Refunds per order | Recovery Center, Returns section | Payments → Date Range Report (transaction view) | Yes |
 | Returns received | `get_returns` | Fulfillment → Customer returns | Yes |
-| Removal orders and shipments | page `/recovery/removals` | Removal Order Detail + Removal Shipment Detail | Yes |
+| Removal orders and shipments | Recovery Center, Removals section | Removal Order Detail + Removal Shipment Detail | Yes |
 | Unit cost | in Sotrics product costs | seller's cost sheet | For value |
 
 ## 3. Checks (US windows, days from the event)
@@ -58,11 +58,11 @@ gives back the case ID (6-15 digits); then status = Submitted. Never file for th
 ## 6. Output
 1. Claims table: type, SKU / FNSKU / order, units owed, estimated value, earliest date, deadline, status, evidence.
 2. "File this week" list sorted by deadline (7 days or less first). 3. One case text per Ready claim.
-4. After filing, the seller enters the case ID in `/recovery/cases` (that writes the Action Log). Data gaps (missing
+4. After filing, the seller enters the case ID in the Cases section of the Recovery Center (that writes the Action Log). Data gaps (missing
    costs, missing reports).
 
 ## Dashboard (final output)
-Build the result as a dashboard artifact in the Sotrics app look (`../../shared/dashboard-style.md`). KPI cards: ready to
+Build the result as a dashboard artifact in the Sotrics app look (the shared dashboard style guide). KPI cards: ready to
 file (count, estimated value), deadlines in 7 days, submitted, paid & reconciled (actual money only), window closed.
 Sections: claims by category (returns, inventory, removals), deadline list, case texts with copy buttons, data gaps.
 Estimates in grey, paid amounts in full colour.

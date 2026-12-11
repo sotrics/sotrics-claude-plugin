@@ -1,16 +1,16 @@
 ---
 name: sotrics-etsy-pnl-review
-description: Reviews Etsy profit and loss by day, week or month (item sales, discounts, refunds, shipping, Etsy fees by type, cost of goods, creation costs, other expenses, net profit) and the listings without a cost, from live Sotrics data or downloaded Etsy CSVs. Use when the user says Etsy P&L, Etsy profit, Etsy fees, how is my Etsy shop doing or Etsy monthly report.
+description: Reviews Etsy profit and loss by day, week or month (item sales, discounts, refunds, shipping, Etsy fees by type, cost of goods, creation costs, other expenses, net profit) and the listings without a cost, from live Sotrics data or exported Etsy CSVs. Use when the user says Etsy P&L, Etsy profit, Etsy fees, how is my Etsy shop doing or Etsy monthly report.
 ---
 
 # Sotrics Etsy P&L Review
 
-Sotrics tool: Etsy → Overview (`/etsy`). SOP: Sotrics Etsy profit rules.
+Sotrics tool: Etsy → Overview. SOP: Sotrics Etsy profit rules.
 Question it answers: what did the Etsy shop really earn, and which costs are missing?
 
 ## 0. Pick the mode
-Sotrics tools available → Connected mode (`../../shared/connected-mode.md`). Otherwise Files mode: Etsy Shop Manager →
-Settings → Options → Download data (Orders and Sold order items CSV) and Finances → Monthly statements (CSV). Say which one you use.
+Sotrics tools available → Connected mode (the shared Connected Mode guide). Otherwise Files mode: Etsy Shop Manager →
+Settings → Options → the data export page (Orders and Sold order items CSV) and Finances → Monthly statements (CSV). Say which one you use.
 
 ## 1. Intake (ask first, do not guess)
 1. Seller account and shop (from `get_etsy_shops`).
@@ -53,6 +53,6 @@ Expenses with an end date are spread evenly per day. Costs typed in another curr
 5. Data gaps.
 
 ## Dashboard (final output)
-Build the result as a dashboard artifact in the Sotrics app look (`../../shared/dashboard-style.md`). KPI cards: item sales,
+Build the result as a dashboard artifact in the Sotrics app look (the shared dashboard style guide). KPI cards: item sales,
 net revenue, Etsy fees, gross profit, net profit and margin, each vs the previous period. Sections: P&L table, fee
 breakdown, per-listing profit, listings missing a cost, data gaps (estimated fees, excluded currencies).

@@ -1,19 +1,19 @@
 ---
 name: sotrics-keyword-profitability
-description: Works out profit per keyword after ad cost by combining PPC search-term spend with Brand Analytics SQP totals (paid + organic) against the product's break-even cost per order, and gives a Scale / Keep / Keep for organic / Cut verdict, in Connected mode (Sotrics MCP) or Files mode (downloaded Search Term Report + SQP). Use when the user says keyword profitability, which keywords make money, profit per keyword, keep or cut keywords, keyword TACoS or is this keyword worth the ad spend.
+description: Works out profit per keyword after ad cost by combining PPC search-term spend with Brand Analytics SQP totals (paid + organic) against the product's break-even cost per order, and gives a Scale / Keep / Keep for organic / Cut verdict, in Connected mode (Sotrics MCP) or Files mode (exported Search Term Report + SQP). Use when the user says keyword profitability, which keywords make money, profit per keyword, keep or cut keywords, keyword TACoS or is this keyword worth the ad spend.
 ---
 
 # Sotrics Keyword Profitability
 
-Sotrics tool: Keyword profitability (`/keyword-profitability`, data `/api/insights/keyword-economics`).
+Sotrics tool: Keyword profitability.
 SOP: Sotrics keyword economics; break-even and TACoS rules as in the PPC benchmark register v1.
 Question it answers: per product and search query, does the ad spend pay for itself once organic orders are counted?
 
 ## 0. Pick the mode
-Sotrics tools available → Connected mode (`../../shared/connected-mode.md`). Otherwise Files mode
-(`../../shared/download-and-wait-protocol.md`). There is no MCP tool for the finished keyword-profitability table: the
-finished verdicts are on `/keyword-profitability`. In Claude, read the two counted sources with the tools below and apply
-the rules in section 3. If `get_search_terms` says the Ads API is pending, take ad spend from the downloaded Search Term
+Sotrics tools available → Connected mode (the shared Connected Mode guide). Otherwise Files mode
+(the shared report files protocol). There is no MCP tool for the finished keyword-profitability table: the
+finished verdicts are on the Keyword profitability page in the Sotrics app. In Claude, read the two counted sources with the tools below and apply
+the rules in section 3. If `get_search_terms` says the Ads API is pending, take ad spend from the exported Search Term
 Report while SQP and costs still come from Sotrics. Say which mode each part uses.
 
 ## 1. Intake (ask first, do not guess)
@@ -67,6 +67,6 @@ Product summary: only keywords with both sources count toward the summary TACoS 
    Keep for organic → check rank in `get_rank_tracker` first. Data gaps.
 
 ## Dashboard (final output)
-Build the result as a dashboard artifact in the Sotrics app look (`../../shared/dashboard-style.md`). KPI cards: ad spend,
+Build the result as a dashboard artifact in the Sotrics app look (the shared dashboard style guide). KPI cards: ad spend,
 keyword sales (paid + organic), keyword TACoS, break-even CPA, keywords to scale, spend on keywords to cut. Sections:
 Verdict breakdown, Keyword table, Trend by period, Next steps, Data gaps (incl. queries with spend but no SQP row).

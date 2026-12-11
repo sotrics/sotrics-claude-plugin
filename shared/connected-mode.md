@@ -1,8 +1,8 @@
 # Sotrics Connected Mode (Sotrics MCP, live data)
 
 Use this mode when the Sotrics tools are available in Claude (tool names start with the Sotrics connector, e.g. `get_ppc_overview`).
-If they are not available, use Files mode (`references/download-and-wait-protocol.md`) or ask the user to connect Sotrics:
-Settings → "AI connections (MCP)" in app.sotrics.com, or in Claude Code: `claude mcp add --transport http sotrics https://app.sotrics.com/api/mcp`.
+If they are not available, use Files mode (the shared report files protocol) or ask the user to connect Sotrics:
+the AI connections page in the Sotrics app.
 
 ## Rules
 1. Start with `list_accounts`. Confirm the seller account and marketplace with the user when there is more than one. Pass `account` on every call.
@@ -19,4 +19,4 @@ Settings → "AI connections (MCP)" in app.sotrics.com, or in Claude Code: `clau
 8. Answers are shortened for the model ("N more rows"). If a list is cut, narrow the request (one ASIN, one campaign, shorter range) instead of guessing the rest.
 
 ## Mixing modes
-Connected and Files mode can be combined: e.g. sales, inventory and SQP from Sotrics, plus the Ads bulk file downloaded by hand while the Ads API is pending. Label every figure with where it came from (Sotrics live / file name).
+Connected and Files mode can be combined: e.g. sales, inventory and SQP from Sotrics, plus the Ads bulk file exported by hand while the Ads API is pending. Label every figure with where it came from (Sotrics live / file name).

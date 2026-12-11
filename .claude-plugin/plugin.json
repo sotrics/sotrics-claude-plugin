@@ -1,10 +1,9 @@
 {
   "name": "sotrics",
-  "version": "1.0.1",
-  "description": "Sotrics skill library for Amazon, eBay and Etsy sellers: 48 guided workflows for PPC, keywords, listings, product research, sourcing, finance, inventory and brand audits. Each skill works with live data through the Sotrics connector, or with reports you download from Seller Central or the Ads console.",
+  "version": "1.0.2",
+  "description": "Sotrics skill library for Amazon, eBay and Etsy sellers: 48 guided workflows for PPC, keywords, listings, product research, sourcing, finance, inventory and brand audits. Each skill works with live data through the Sotrics connector, or with reports you export from Seller Central or the Ads console.",
   "author": {
     "name": "Muhammad Wajahat",
-    "email": "hello@sotrics.com",
     "url": "https://sotrics.com"
   },
   "homepage": "https://app.sotrics.com/docs/ai",

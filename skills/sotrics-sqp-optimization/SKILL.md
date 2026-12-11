@@ -1,18 +1,18 @@
 ---
 name: sotrics-sqp-optimization
-description: Reads Amazon Brand Analytics Search Query Performance per product and finds the funnel gap on each query (visibility, click, conversion) from impression, click, cart and purchase share versus the market, flags opportunity queries and gives the fix, in Connected mode (Sotrics MCP) or Files mode (downloaded SQP report). Use when the user says SQP, search query performance, SQP optimization, impression share, purchase share, funnel gaps or which queries to push.
+description: Reads Amazon Brand Analytics Search Query Performance per product and finds the funnel gap on each query (visibility, click, conversion) from impression, click, cart and purchase share versus the market, flags opportunity queries and gives the fix, in Connected mode (Sotrics MCP) or Files mode (exported SQP report). Use when the user says SQP, search query performance, SQP optimization, impression share, purchase share, funnel gaps or which queries to push.
 ---
 
 # Sotrics SQP Optimization
 
-Sotrics tool: SQP optimization (`/sqp`, data `/api/insights/sqp`). SOP: Sotrics SQP logic, diagnosis order
+Sotrics tool: SQP optimization. SOP: Sotrics SQP logic, diagnosis order
 and share benchmark from the PPC benchmark register v1, SQP targets from `sotrics-ppc-reporting-and-tracking`.
 Question it answers: on each search query, where does the product lose the shopper: not seen, seen but not clicked, or clicked but not bought?
 
 ## 0. Pick the mode
-Sotrics tools available → Connected mode (`../../shared/connected-mode.md`). Otherwise Files mode
-(`../../shared/download-and-wait-protocol.md`). SQP comes from Brand Analytics, not the Ads API, so it works in Connected mode
-even while Ads data is pending; only the PPC columns (ad spend, ad CTR / CVR) then come from the downloaded Search Term Report.
+Sotrics tools available → Connected mode (the shared Connected Mode guide). Otherwise Files mode
+(the shared report files protocol). SQP comes from Brand Analytics, not the Ads API, so it works in Connected mode
+even while Ads data is pending; only the PPC columns (ad spend, ad CTR / CVR) then come from the exported Search Term Report.
 Say which mode each part uses.
 
 ## 1. Intake (ask first, do not guess)
@@ -64,6 +64,6 @@ opportunity, funnel gap, fix), top 10 actions with owner skill, data gaps. Conne
 can add opportunity queries to the Rank tracker; after changes are made, offer `record_action`.
 
 ## Dashboard (final output)
-Build the result as a dashboard artifact in the Sotrics app look (`../../shared/dashboard-style.md`). KPI cards: queries,
+Build the result as a dashboard artifact in the Sotrics app look (the shared dashboard style guide). KPI cards: queries,
 opportunities, impression share, purchase share, our vs market CTR, our vs market CVR. Sections: Funnel (impression → click →
 cart → purchase share), Gap breakdown, Opportunity queries, Query table, Top actions, Week-over-week movers, Data gaps.

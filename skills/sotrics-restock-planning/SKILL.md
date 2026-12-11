@@ -1,17 +1,17 @@
 ---
 name: sotrics-restock-planning
-description: Plans restocks per product with Sotrics live data or downloaded inventory and sales reports - days of cover, stockout and reorder dates, low-inventory-fee risk and order quantities rounded to MOQ and carton. Use when the user says restock plan, when should I reorder, days of cover, am I going to run out, reorder quantity or inventory planning.
+description: Plans restocks per product with Sotrics live data or exported inventory and sales reports - days of cover, stockout and reorder dates, low-inventory-fee risk and order quantities rounded to MOQ and carton. Use when the user says restock plan, when should I reorder, days of cover, am I going to run out, reorder quantity or inventory planning.
 ---
 
 # Sotrics Restock Planning
 
-Sotrics tool: Inventory (`/inventory`), Purchase orders (`/supply-chain/purchase-orders`), Velocity forecast (daily) tab.
+Sotrics tool: Inventory, Purchase orders, Velocity forecast (daily) tab.
 SOP: Sotrics inventory planning sheet + Forecasting Phase 3.
 Question it answers: which products need an order now, how many units, and by when.
 
 ## 0. Pick the mode
-Sotrics tools available → Connected mode (`../../shared/connected-mode.md`). Otherwise Files mode
-(`../../shared/download-and-wait-protocol.md`). Say which one you use. Read-only towards Amazon: you deliver a reorder list,
+Sotrics tools available → Connected mode (the shared Connected Mode guide). Otherwise Files mode
+(the shared report files protocol). Say which one you use. Read-only towards Amazon: you deliver a reorder list,
 the seller places the orders.
 
 ## 1. Intake (ask first, do not guess)
@@ -73,7 +73,7 @@ Reorder list (SKU, ASIN, status, days of cover, stockout date, order-by date, or
 a CSV of the same, and the assumptions used (lead time source, velocity window).
 
 ## Dashboard (final output)
-Build the result as a dashboard artifact in the Sotrics app look (`../../shared/dashboard-style.md`). KPI cards: SKUs to
+Build the result as a dashboard artifact in the Sotrics app look (the shared dashboard style guide). KPI cards: SKUs to
 reorder now, SKUs at low-inventory-fee risk, units to order, earliest stockout date, overstocked SKUs. Sections: Reorder
 list (status colour), Stock timeline per flagged product, Open POs and inbound, Overstock, No-sales SKUs, Assumptions,
 Data gaps.

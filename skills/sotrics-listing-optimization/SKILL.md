@@ -1,17 +1,17 @@
 ---
 name: sotrics-listing-optimization
-description: "Rewrites an Amazon listing (title, bullets, description, backend search terms) around the product's real keywords and shopper questions, checks Amazon limits and attribute fill, and delivers a change file the seller applies, from Sotrics data or downloaded files. Use when the user says optimize my listing, rewrite my title, listing optimization, backend keywords, keyword juice or fill attributes."
+description: "Rewrites an Amazon listing (title, bullets, description, backend search terms) around the product's real keywords and shopper questions, checks Amazon limits and attribute fill, and delivers a change file the seller applies, from Sotrics data or exported files. Use when the user says optimize my listing, rewrite my title, listing optimization, backend keywords, keyword juice or fill attributes."
 ---
 
 # Sotrics Listing Optimization
 
-Sotrics tools: Listing optimisation (`/listing-optimization`, keyword juice) and Listing assistant (`/listing-assistant`,
-AI readiness + attribute builder). SOP: listing limits and readiness checks.
+Sotrics tools: Listing optimisation (keyword juice) and Listing assistant
+(AI readiness + attribute builder). SOP: listing limits and readiness checks.
 Question it answers: what should the listing say so it is indexed for the right keywords and answers buyers' questions?
 
 ## 0. Pick the mode
-Sotrics tools available → Connected mode (`../../shared/connected-mode.md`). Otherwise Files mode
-(`../../shared/download-and-wait-protocol.md`). Say which one you use.
+Sotrics tools available → Connected mode (the shared Connected Mode guide). Otherwise Files mode
+(the shared report files protocol). Say which one you use.
 No MCP tool returns the listing text, keyword juice or Amazon's attribute list: read them in the app pages above, or copy
 the live listing from the product page / ask the user to paste it.
 
@@ -24,7 +24,7 @@ the live listing from the product page / ask the user to paste it.
 ## 2. Data
 | Need | Connected mode (tool) | Files mode (report, range) | Required? |
 |---|---|---|---|
-| Current listing text, images, attributes | app `/listing-assistant` | product page copy, or user paste | Yes |
+| Current listing text, images, attributes | app  | product page copy, or user paste | Yes |
 | Relevant keywords + volume | `get_keyword_analysis` | Reverse-ASIN / keyword file | Yes |
 | Organic rank per keyword | `get_rank_tracker` | Rank tool export or manual check | No |
 | Shopper questions / complaints | `get_review_intelligence` | Review export, Q&A copy | No |
@@ -54,7 +54,7 @@ the live listing from the product page / ask the user to paste it.
 Highest-volume relevant keywords go in the title, then bullets, then description, then backend.
 
 **Keyword juice** (title weighs most, then bullets, then description; backend adds nothing): Connected mode reads the
-finished score on `/listing-optimization`. Files mode: not available without Sotrics; show the placement map instead.
+finished score on the Listing optimisation page in the Sotrics app. Files mode: not available without Sotrics; show the placement map instead.
 
 **Writing rules:** facts from the seller, listing, reviews only; flag risky claims (medical, "best seller", pricing,
 guarantees, competitor names); never exceed a limit; keep the brand first in the title.
@@ -68,6 +68,6 @@ guarantees, competitor names); never exceed a limit; keep the brand first in the
 Connected: after the seller applies it, offer `record_action` (clear yes first) so impact checks can read it.
 
 ## Dashboard (final output)
-Build the result as a dashboard artifact in the Sotrics app look (`../../shared/dashboard-style.md`). KPI cards: title
+Build the result as a dashboard artifact in the Sotrics app look (the shared dashboard style guide). KPI cards: title
 length, bullets filled, backend bytes used, high-volume keywords in title %, opportunities flagged, keyword juice (Connected
-only). Sections: Before / after, Placement map, Opportunities, Attribute fill, Checks, Change file download, Data gaps.
+only). Sections: Before / after, Placement map, Opportunities, Attribute fill, Checks, Change file export, Data gaps.

@@ -1,17 +1,17 @@
 ---
 name: sotrics-pnl-review
-description: Reviews profit and loss by period and by product (sales, refunds, Amazon fees, landed cost, CM1/CM2/CM3, margin, ROI) and explains what moved and why, from live Sotrics data or downloaded Seller Central reports. Use when the user says P&L review, profit and loss, why did profit drop, margin review, CM2 by product or monthly profit report.
+description: Reviews profit and loss by period and by product (sales, refunds, Amazon fees, landed cost, CM1/CM2/CM3, margin, ROI) and explains what moved and why, from live Sotrics data or exported Seller Central reports. Use when the user says P&L review, profit and loss, why did profit drop, margin review, CM2 by product or monthly profit report.
 ---
 
 # Sotrics P&L Review
 
-Sotrics tool: Dashboard → P&L view (`/dashboard?view=pnl`) and Trends (`/dashboard?view=trends`). SOP: Sotrics P&L
+Sotrics tool: Dashboard → P&L view and Trends. SOP: Sotrics P&L
 definitions + SKU Optimization margin flags.
 Question it answers: how much did we really make, per period and per product, and what changed it?
 
 ## 0. Pick the mode
-Sotrics tools available → Connected mode (`../../shared/connected-mode.md`). Otherwise Files mode
-(`../../shared/download-and-wait-protocol.md`). Say which one you use. Ads data pending → ad rows come from Files mode.
+Sotrics tools available → Connected mode (the shared Connected Mode guide). Otherwise Files mode
+(the shared report files protocol). Say which one you use. Ads data pending → ad rows come from Files mode.
 
 ## 1. Intake (ask first, do not guess)
 1. Seller account and marketplace, or "all marketplaces" (then everything is in USD).
@@ -70,7 +70,7 @@ only from the Ads report. Without costs, stop at net revenue and Amazon fees and
 5. Data gaps.
 
 ## Dashboard (final output)
-Build the result as a dashboard artifact in the Sotrics app look (`../../shared/dashboard-style.md`). KPI cards: sales,
+Build the result as a dashboard artifact in the Sotrics app look (the shared dashboard style guide). KPI cards: sales,
 net revenue, Amazon fees, CM2 and gross margin %, CM3 and margin %, ROI, refund %, each with change vs the previous
 period. Sections: P&L table by period, profit bridge chart, per-product P&L sortable by CM2/CM3, flagged products,
 account-level fees, data gaps (missing costs, Ads pending, currency notes).

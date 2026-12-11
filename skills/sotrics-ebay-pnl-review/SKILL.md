@@ -1,17 +1,17 @@
 ---
 name: sotrics-ebay-pnl-review
-description: Reviews eBay profit and loss by period and by product (sales, refunds, eBay fees, labels, ad spend, product cost, CM1/CM2/CM3, net profit) with the basis of every figure (Confirmed, Estimated, Pending, Missing), from live Sotrics data or downloaded eBay reports. Use when the user says eBay P&L, eBay profit, how is my eBay store doing, eBay margins, eBay fees review or eBay monthly report.
+description: Reviews eBay profit and loss by period and by product (sales, refunds, eBay fees, labels, ad spend, product cost, CM1/CM2/CM3, net profit) with the basis of every figure (Confirmed, Estimated, Pending, Missing), from live Sotrics data or exported eBay reports. Use when the user says eBay P&L, eBay profit, how is my eBay store doing, eBay margins, eBay fees review or eBay monthly report.
 ---
 
 # Sotrics eBay P&L Review
 
-Sotrics tool: eBay → Overview, Profit & loss, Reporting & tracking (`/channels/ebay/overview`, `/pnl`, `/reporting`).
+Sotrics tool: eBay → Overview, Profit & loss, Reporting & tracking.
 SOP: Sotrics eBay profit rules.
 Question it answers: what did the eBay store really earn, per period and per product, and how sure are those numbers?
 
 ## 0. Pick the mode
-Sotrics tools available → Connected mode (`../../shared/connected-mode.md`). Otherwise Files mode
-(`../../shared/download-and-wait-protocol.md`, eBay section below). Say which one you use.
+Sotrics tools available → Connected mode (the shared Connected Mode guide). Otherwise Files mode
+(the shared report files protocol, eBay section below). Say which one you use.
 eBay is a channel of its own: an account can be eBay-only. Check `get_connected_channels` first, never answer
 "not connected" because Amazon is missing.
 
@@ -28,7 +28,7 @@ eBay is a channel of its own: an account can be eBay-only. Check `get_connected_
 | Tiles (Today … This month, or weeks / months / quarters) | `get_ebay_period_tiles` (grain) | — | Optional |
 | P&L totals, days, products, fee breakdown | `get_ebay_profit_and_loss` (from, to) | Seller Hub → Payments → Reports → Transaction report (CSV) | Yes |
 | One row per period, by product | `get_ebay_reporting` (range or from/to, grain, product) | Transaction report, one per month | Yes |
-| Orders with their profit | `get_ebay_orders` | Seller Hub → Orders → Download report | Optional |
+| Orders with their profit | `get_ebay_orders` | Seller Hub → Orders → report export | Optional |
 | Product costs, supplier, tags | `get_ebay_products` | The seller's cost sheet | Yes for profit |
 | Ad spend by day | `get_ebay_ad_spend` | Transaction report, "Promoted Listings" fee rows | For CM3 |
 
@@ -67,6 +67,6 @@ give refunds. Product cost only from the seller's sheet. Anything you cannot tie
 5. Data gaps.
 
 ## Dashboard (final output)
-Build the result as a dashboard artifact in the Sotrics app look (`../../shared/dashboard-style.md`). KPI cards: sales, net
+Build the result as a dashboard artifact in the Sotrics app look (the shared dashboard style guide). KPI cards: sales, net
 revenue, eBay fees, ad spend, CM2, net profit and margin, each with its basis tag and change vs the previous period.
 Sections: P&L by period, profit bridge, products table (losses red), completeness (pending / missing), data gaps.

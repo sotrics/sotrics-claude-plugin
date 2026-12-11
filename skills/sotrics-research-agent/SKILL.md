@@ -5,12 +5,12 @@ description: Runs and steers the Sotrics R&D Agent (Research Automation) - start
 
 # Sotrics R&D Agent
 
-Sotrics tool: R&D Agent (`/research-automation`), Product Ideation, Product pipeline. SOP: the Sotrics research plan
+Sotrics tool: R&D Agent, Product Ideation, Product pipeline. SOP: the Sotrics research plan
 (decisions DR-RD-1…14) and the R&D Rules Store.
 Question it answers: which keywords turn into a validated product with an offer and landed cost, and why?
 
 ## 0. Pick the mode
-Connected mode only (`../../shared/connected-mode.md`): runs happen inside Sotrics. Without it, use `sotrics-product-research`
+Connected mode only (the shared Connected Mode guide): runs happen inside Sotrics. Without it, use `sotrics-product-research`
 in Files mode instead.
 
 ## 1. Intake (ask first, do not guess)
@@ -55,6 +55,6 @@ A rejection always carries its category; never present a rejected product as val
 4. For rejected: the category and the number that failed; offer a free `recheck` only if the user wants other limits.
 
 ## Dashboard (final output)
-Build the result as a dashboard artifact in the Sotrics app look (`../../shared/dashboard-style.md`). KPI cards: runs
+Build the result as a dashboard artifact in the Sotrics app look (the shared dashboard style guide). KPI cards: runs
 running, needs you, validated, rejected, credit used today vs limit. Sections: runs table, validated products with offers,
 decisions waiting, rejection reasons, data gaps.

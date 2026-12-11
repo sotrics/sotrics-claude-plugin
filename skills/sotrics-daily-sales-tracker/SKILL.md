@@ -1,16 +1,16 @@
 ---
 name: sotrics-daily-sales-tracker
-description: Builds the Sotrics daily sales tracker, one row per day, week or month per product or account (sales, units, orders, sessions, CVR, ad spend, ACoS, TACoS, CM3, SQP share, page-1 dominance), from live Sotrics data or downloaded reports. Use when the user says daily sales tracker, tracking sheet, daily numbers, weekly tracker, sales velocity or how did yesterday go.
+description: Builds the Sotrics daily sales tracker, one row per day, week or month per product or account (sales, units, orders, sessions, CVR, ad spend, ACoS, TACoS, CM3, SQP share, page-1 dominance), from live Sotrics data or exported reports. Use when the user says daily sales tracker, tracking sheet, daily numbers, weekly tracker, sales velocity or how did yesterday go.
 ---
 
 # Sotrics Daily Sales Tracker
 
-Sotrics tool: Reporting & tracking (`/tracking`). SOP: Sotrics tracking sheet, metric definitions in Sotrics.
+Sotrics tool: Reporting & tracking. SOP: Sotrics tracking sheet, metric definitions in Sotrics.
 Question it answers: day by day (or week / month), is this product on pace, and what changed?
 
 ## 0. Pick the mode
-Sotrics tools available → Connected mode (`../../shared/connected-mode.md`). Otherwise Files mode
-(`../../shared/download-and-wait-protocol.md`). Say which one you use. Ads API pending → the PPC columns come from files.
+Sotrics tools available → Connected mode (the shared Connected Mode guide). Otherwise Files mode
+(the shared report files protocol). Say which one you use. Ads API pending → the PPC columns come from files.
 
 ## 1. Intake (ask first, do not guess)
 1. Account, marketplace, and product (child ASIN, parent, or all products).
@@ -29,7 +29,7 @@ Sotrics tools available → Connected mode (`../../shared/connected-mode.md`). O
 | Page-1 / top-5 / top-10 keyword counts | `get_rank_tracker` | not available without Sotrics | Optional |
 | Stock for target velocity | `get_inventory` | Inventory report | Optional |
 | What happened that day (own changes, competitor changes) | `get_action_log`, `get_competitor_changes` | ask the user | Optional |
-| Price, reviews, rating, review rate | not in the MCP tools: see `/tracking` in the app | product page / user | Optional |
+| Price, reviews, rating, review rate | not in the MCP tools: see  in the app | product page / user | Optional |
 | Sales by state / country | `get_sales_by_region` | Orders report ship-state | Optional |
 
 ## 3. Column definitions (same as the app)
@@ -61,6 +61,6 @@ Keep unsynced days empty, never zero. Exclude today and partial weeks.
 3. CSV/Excel copy of the table. Data gaps per column group.
 
 ## Dashboard (final output)
-Build the result as a dashboard artifact in the Sotrics app look (`../../shared/dashboard-style.md`). KPI cards: sales,
+Build the result as a dashboard artifact in the Sotrics app look (the shared dashboard style guide). KPI cards: sales,
 units, sessions, listing CVR, ACoS, TACoS, CM3 per unit, page-1 keywords (latest period vs previous). Sections:
 multi-metric trend chart (max 5 lines), the tracker table with change arrows, notes with dated events, data gaps.

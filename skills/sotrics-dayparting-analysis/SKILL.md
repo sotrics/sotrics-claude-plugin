@@ -12,8 +12,8 @@ The schedule itself is built by `sotrics-dayparting-schedule`.
 
 ## 0. Pick the mode
 Hour-of-day ads data is not in the Sotrics MCP tools yet. So:
-- **Day of week:** Connected mode (`../../shared/connected-mode.md`) with daily data, or Files mode.
-- **Hour of day:** always Files mode (`../../shared/download-and-wait-protocol.md`).
+- **Day of week:** Connected mode (the shared Connected Mode guide) with daily data, or Files mode.
+- **Hour of day:** always Files mode (the shared report files protocol).
 Say which source each chart uses.
 
 ## 1. Intake (ask first, do not guess)
@@ -61,6 +61,6 @@ Range: at least 4 complete weeks (28 days); 8 weeks is better. Whole weeks only,
 4. Hand-off: "Build the schedule?" → `sotrics-dayparting-schedule` with these classes.
 
 ## Dashboard (final output)
-Build the result as a dashboard artifact in the Sotrics app look (`../../shared/dashboard-style.md`). KPI cards: spend in Weak + Dead
+Build the result as a dashboard artifact in the Sotrics app look (the shared dashboard style guide). KPI cards: spend in Weak + Dead
 hours, Prime-hour sales share, best block, worst block, data coverage %. Sections: CVR heat map, ACoS heat map, Spend heat map,
 Day of week table, Hour-block table with classes, [P] thresholds used, Data gaps.

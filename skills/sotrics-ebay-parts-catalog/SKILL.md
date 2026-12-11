@@ -5,12 +5,11 @@ description: Finds which supplier parts to list on eBay next - supplier catalog 
 
 # Sotrics eBay Parts Catalog
 
-Sotrics tool: eBay → Supplier catalog, Competitors, Bundle finder, Media Library (`/channels/ebay/suppliers`, `/competitors`,
-`/bundles`, `/media`). SOP: supplier P&L, OE lookup.
+Sotrics tool: eBay → Supplier catalog, Competitors, Bundle finder, Media Library. SOP: supplier P&L, OE lookup.
 Question it answers: which parts are worth listing, who already sells them, and is everything ready to list (photos, fitment)?
 
 ## 0. Pick the mode
-This workflow needs Connected mode (`../../shared/connected-mode.md`): the catalog, competitor reads and photo hosting live
+This workflow needs Connected mode (the shared Connected Mode guide): the catalog, competitor reads and photo hosting live
 in Sotrics. Without it, ask the seller for the supplier price list and work only on the sheet (no competitor or fitment data).
 
 ## 1. Intake (ask first, do not guess)
@@ -53,6 +52,6 @@ in Sotrics. Without it, ask the seller for the supplier price list and work only
 4. Next steps: upload photos, build the bulk file, then approve in Sotrics.
 
 ## Dashboard (final output)
-Build the result as a dashboard artifact in the Sotrics app look (`../../shared/dashboard-style.md`). KPI cards: parts in
+Build the result as a dashboard artifact in the Sotrics app look (the shared dashboard style guide). KPI cards: parts in
 catalog, parts with positive profit, parts already sold by competitors, folders missing photos. Sections: shortlist table,
 competitor changes, readiness checklist, data gaps (estimates, rates not set, allowance used).

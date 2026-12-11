@@ -5,12 +5,12 @@ description: Answers company questions from the seller's Sotrics company brain (
 
 # Sotrics Company Brain
 
-Sotrics tool: Company brain (`/brain`), AI agent team (`/agent-team`), Work orders (`/work-orders`).
+Sotrics tool: Company brain, AI agent team, Work orders.
 SOP: librarian rule (DR-BRAIN-1): company questions start at the context page and cite the note path.
 Question it answers: what has the company decided, and what has the AI team done and learned since?
 
 ## 0. Pick the mode
-Connected mode only (`../../shared/connected-mode.md`). Without it, ask the user to paste the note; never answer company
+Connected mode only (the shared Connected Mode guide). Without it, ask the user to paste the note; never answer company
 rules from memory.
 
 ## 1. Intake (ask first, do not guess)
@@ -47,6 +47,6 @@ Nothing in Claude writes to the brain; new rules are proposed for the owner to f
 3. Proposals: rules worth adding to the brain (text + the folder it belongs in), for the owner to approve.
 
 ## Dashboard (final output)
-Build the result as a dashboard artifact in the Sotrics app look (`../../shared/dashboard-style.md`). KPI cards: notes read,
+Build the result as a dashboard artifact in the Sotrics app look (the shared dashboard style guide). KPI cards: notes read,
 learnings this period, work orders waiting, failed. Sections: answer with citations, learnings by department, work order
 table, proposed rules, data gaps.

@@ -5,12 +5,12 @@ description: Reviews what tracked competitors changed (price, deals, Buy Box, ti
 
 # Sotrics Competitor Tracking
 
-Sotrics tool: Competitor tracker (`/competitors`), alerts category Competitor. SOP: change rules in Sotrics and the built-in competitor alert rules.
+Sotrics tool: Competitor tracker, alerts category Competitor. SOP: change rules in Sotrics and the built-in competitor alert rules.
 Question it answers: what did the competitors of my product change, and does any change need an answer from me?
 
 ## 0. Pick the mode
-Sotrics tools available → Connected mode (`../../shared/connected-mode.md`). Otherwise Files mode
-(`../../shared/download-and-wait-protocol.md`). Say which one you use.
+Sotrics tools available → Connected mode (the shared Connected Mode guide). Otherwise Files mode
+(the shared report files protocol). Say which one you use.
 
 ## 1. Intake (ask first, do not guess)
 1. Marketplace and our ASIN (or all our products).
@@ -25,7 +25,7 @@ Sotrics tools available → Connected mode (`../../shared/connected-mode.md`). O
 | Our own sales, sessions, CVR in the same days | `get_sales_overview`, `get_products` | Business Report by child ASIN (same range) | For impact |
 | Open competitor alerts | `get_alerts` | — | Optional |
 | Pipeline competitor history (research projects) | `get_competitor_history` (`projectId`, `asin`) | Keepa CSV | Optional |
-Adding or removing tracked competitors is done on `/competitors` (no MCP tool). Text and image changes cannot be seen in a Keepa
+Adding or removing tracked competitors is done on the Competitor tracker page in the Sotrics app (no MCP tool). Text and image changes cannot be seen in a Keepa
 price file: in Files mode list them as a data gap unless the user supplies before / after copies.
 
 ## 3. Rules
@@ -63,6 +63,6 @@ Change timeline (date, competitor, type, before → after), changes that matter 
 Updating an alert's status uses `update_alert` and logging a response uses `record_action`, each only after a clear yes.
 
 ## Dashboard (final output)
-Build the result as a dashboard artifact in the Sotrics app look (`../../shared/dashboard-style.md`). KPI cards: competitors tracked,
+Build the result as a dashboard artifact in the Sotrics app look (the shared dashboard style guide). KPI cards: competitors tracked,
 changes in period, price drops, deals started, listing changes, open competitor alerts. Sections: change timeline, price vs our price
 chart, changes that matter, suggested answers, data gaps.

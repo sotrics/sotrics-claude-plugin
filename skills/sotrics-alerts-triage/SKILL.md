@@ -1,18 +1,18 @@
 ---
 name: sotrics-alerts-triage
-description: Turns open Sotrics smart alerts into a short ranked job list (one job per product and issue, playbook steps, effort, what happens if ignored) and checks whether approved jobs worked, from Sotrics live alerts or, without Sotrics, from downloaded Business, inventory and returns reports. Use when the user says triage my alerts, what should I fix today, autopilot, job list, open alerts or did it work.
+description: Turns open Sotrics smart alerts into a short ranked job list (one job per product and issue, playbook steps, effort, what happens if ignored) and checks whether approved jobs worked, from Sotrics live alerts or, without Sotrics, from exported Business, inventory and returns reports. Use when the user says triage my alerts, what should I fix today, autopilot, job list, open alerts or did it work.
 ---
 
 # Sotrics Alerts Triage
 
-Sotrics tool: Alerts & Monitoring (`/alerts/overview`) and Autopilot (`/autopilot`). SOP: Sotrics smart-alert and Autopilot rules;
+Sotrics tool: Alerts & Monitoring and Autopilot. SOP: Sotrics smart-alert and Autopilot rules;
 built-in rules in Sotrics. Question it answers: which few problems to work on now, and did last week's fixes clear.
 
 ## 0. Pick the mode
-Sotrics tools available → Connected mode (`../../shared/connected-mode.md`). Otherwise Files mode
-(`../../shared/download-and-wait-protocol.md`). Say which one you use.
+Sotrics tools available → Connected mode (the shared Connected Mode guide). Otherwise Files mode
+(the shared report files protocol). Say which one you use.
 The Autopilot plan and its "Did it work?" scorecard have **no MCP tool**: Connected mode builds the job list from
-`get_alerts` with the rules below; the app page `/autopilot` shows Sotrics' own ranking and learning.
+`get_alerts` with the rules below; the Autopilot page in the Sotrics app shows Sotrics' own ranking and learning.
 
 ## 1. Intake (ask first, do not guess)
 1. Account and marketplace (Connected: `list_accounts`).
@@ -75,6 +75,6 @@ Missing data never fires. Files mode applies only the rules the files can answer
 Say "the data stopped meeting the rule", never "the action caused it".
 
 ## Dashboard (final output)
-Build the result as a dashboard artifact in the Sotrics app look (`../../shared/dashboard-style.md`). KPI cards: active
+Build the result as a dashboard artifact in the Sotrics app look (the shared dashboard style guide). KPI cards: active
 alerts, critical, jobs in progress, cleared % (last 90 days). Sections: Job list (severity colour, steps, effort, if
 ignored), More alerts not in the plan, Did it work? table, Decisions to confirm, Data gaps.

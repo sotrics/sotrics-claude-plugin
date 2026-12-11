@@ -5,12 +5,12 @@ description: Turns what buyers say about a product (Amazon review topics, catego
 
 # Sotrics Review Intelligence
 
-Sotrics tool: Review intelligence (`/review-intelligence`) and Product Pipeline → Review analysis tab. SOP: Sotrics review analysis. No AI decides a number: groups come from stars, themes from word lists.
+Sotrics tool: Review intelligence and Product Pipeline → Review analysis tab. SOP: Sotrics review analysis. No AI decides a number: groups come from stars, themes from word lists.
 Question it answers: what do buyers love, hate and wish for, and where is this product worse than its category?
 
 ## 0. Pick the mode
-Sotrics tools available → Connected mode (`../../shared/connected-mode.md`). Otherwise Files mode
-(`../../shared/download-and-wait-protocol.md`). Say which one you use.
+Sotrics tools available → Connected mode (the shared Connected Mode guide). Otherwise Files mode
+(the shared report files protocol). Say which one you use.
 
 ## 1. Intake (ask first, do not guess)
 1. Marketplace and the child ASIN (own product, or a competitor in a pipeline project).
@@ -21,7 +21,7 @@ Sotrics tools available → Connected mode (`../../shared/connected-mode.md`). O
 | Need | Connected mode (tool) | Files mode (report) | Required? |
 |---|---|---|---|
 | Topics (positive / negative, % of reviews, star impact, subtopics, snippets), category benchmark (all + top 25%), 6-month trends, return topics, customer profile, gap findings, latest AI report | `get_review_intelligence` (`product`, `compare`, `marketplace`) | — (Amazon Customer Feedback API: needs Sotrics) | Connected only |
-| Imported reviews of pipeline competitors | `get_research_project` (competitor list) + app tab `/product-pipeline/<id>?tab=reviews` | Any review CSV / Excel (rating, title, text, date; no reviewer names) | Files mode |
+| Imported reviews of pipeline competitors | `get_research_project` (competitor list) + Review analysis tab in the Sotrics app | Any review CSV / Excel (rating, title, text, date; no reviewer names) | Files mode |
 | Return reasons of own ASIN | `get_returns` | FBA customer returns report (Seller Central → Reports → Fulfillment) | Optional |
 | Review analysis of a pipeline project (themes, phrases, requests, ideas) | `get_review_analysis` (projectId); missing reviews: `fetch_competitor_reviews` (spends credit, ask first) | Review CSV import | Optional |
 Customer Feedback covers US, UK, DE, FR, IT, ES, JP only and needs the Selling Partner Insights or Brand Analytics role. "Too few
@@ -56,6 +56,6 @@ Top 5 complaints and top 5 likes with share and a real quote each, the gap table
 product / listing, data gaps. After the user agrees on a change, offer `record_action` (Action Log) with their yes.
 
 ## Dashboard (final output)
-Build the result as a dashboard artifact in the Sotrics app look (`../../shared/dashboard-style.md`). KPI cards: reviews analysed,
+Build the result as a dashboard artifact in the Sotrics app look (the shared dashboard style guide). KPI cards: reviews analysed,
 average rating, critical %, top complaint, top like, biggest category gap. Sections: topic table (ours vs category vs top 25%),
 gap findings, 6-month complaint trend, customer profile, competitor comparison matrix, improvement ideas, data gaps.

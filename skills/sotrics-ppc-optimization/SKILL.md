@@ -1,15 +1,15 @@
 ---
 name: sotrics-ppc-optimization
-description: "Runs Sotrics PPC optimization in Connected mode (Sotrics MCP live data) or Files mode (downloaded Ads bulk and search term files): sets the objective, derives the ACoS target from the approved benchmark register, and builds the bulk-upload file. Use when the user says optimize PPC, optimise campaigns, set ACoS target, or bid changes."
+description: "Runs Sotrics PPC optimization in Connected mode (Sotrics MCP live data) or Files mode (exported Ads bulk and search term files): sets the objective, derives the ACoS target from the approved benchmark register, and builds the bulk-upload file. Use when the user says optimize PPC, optimise campaigns, set ACoS target, or bid changes."
 ---
 
 # Sotrics PPC Optimization
 
-Before requesting any file, read `../../shared/download-and-wait-protocol.md` and follow it exactly (request all files, 5-minute check loop, validate before analysing). Ask the intake questions before doing anything else. Never invent data; log gaps.
+Before requesting any file, read the shared report files protocol and follow it exactly (request all files, 5-minute check loop, validate before analysing). Ask the intake questions before doing anything else. Never invent data; log gaps.
 
 ## 0. Pick the mode
-Sotrics tools available → Connected mode (`../../shared/connected-mode.md`). Otherwise Files mode (section 2 files,
-`../../shared/download-and-wait-protocol.md`). Ads API data may be "pending" in Sotrics: then the Ads part (campaigns, search
+Sotrics tools available → Connected mode (the shared Connected Mode guide). Otherwise Files mode (section 2 files,
+the shared report files protocol). Ads API data may be "pending" in Sotrics: then the Ads part (campaigns, search
 terms, placements) falls back to Files mode while sales, TACoS, CM2 and SQP still come from Sotrics. Say which mode each part uses.
 
 **Connected-mode data mapping**
@@ -35,7 +35,7 @@ Goal: set the campaign **objective**, derive an **ACoS target**, and optimize ca
 4. Margin: CM2 % (or price, landed cost, FBA fees so it can be computed). Launch stage (organic share < 40%) or Scale.
 5. Match-type targets before building any new campaign.
 
-## 2. Files (follow ../../shared/download-and-wait-protocol.md)
+## 2. Files (follow the shared report files protocol)
 - Ads **Bulk file** (30 days) - required
 - **SP Search Term Report** (30 days) - required
 - Business Report by child ASIN (same range) - for TACoS
@@ -98,4 +98,4 @@ Status, Placement, Bid, Budget, Negatives.
 Re-check in 7 days (one lever rule). Hand the user the reporting SOP for weekly tracking.
 
 ## Dashboard (final output)
-Build the result as a dashboard artifact in the Sotrics app look (../../shared/dashboard-style.md). Contents: KPI cards: objective, target ACoS, ceiling, current ACoS, TACoS, wasted ad spend %. Sections: Change list table (campaign, target, lever, old, new, reason, rule ID), Bid changes, Negatives, Placements, Budgets, Skipped items. Include the bulk-upload file as a download link/button and the 10-row spot-check list.
+Build the result as a dashboard artifact in the Sotrics app look (the shared dashboard style guide). Contents: KPI cards: objective, target ACoS, ceiling, current ACoS, TACoS, wasted ad spend %. Sections: Change list table (campaign, target, lever, old, new, reason, rule ID), Bid changes, Negatives, Placements, Budgets, Skipped items. Include the bulk-upload file as a export link/button and the 10-row spot-check list.
